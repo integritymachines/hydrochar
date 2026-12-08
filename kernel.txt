@@ -1,0 +1,84 @@
+Hydrochar — Kernel
+v0.1 | 2026-12-08 | Claude
+Status: PROPOSED. A approval pending.
+Sources: hydrochar.txt (About hydrochar, issues N0–N29). F1: value cycle figure, © act4carbon (N19).
+Marks: [def] definition. [cit Nk] cited from issue k, unverified. [der] derived here. [conj] conjecture. [emp] empirical obligation.
+
+CONCEPT
+Hydrothermal carbonization (HTC) converts wet residual biomass into stable solid carbon at low temperature and pressure. F1 combines two structures: a process flow (mass, carbon, energy, nutrients) and a value chain (steps, owners, handovers, revenues). The kernel expresses both on one boundary. Upstream biomass formation is exogenous. Removal claims require storage and a shared audit trail.
+
+KERNEL
+
+K1 BOUNDARY [def]
+Environment: photosynthesis, food, materials, electricity, markets. Not commercialized.
+Coupled units U_F (fermenter, biogas or sewage plant), U_CHP (power plant). Interfaces only:
+  U_F -> S : residue stream b.   U_CHP -> S : heat Q_in at T_in (200–400 °C [cit N19, F1]).   S -> U_F : treated process water.
+System S: HTC unit P, nutrient recovery N, application A, end product E, audit trail L.
+Carbon crosses the system boundary twice: CO2 in (exogenous, via b), solid carbon out (via E).
+
+K2 ONTOLOGY [def]
+  inductive Stage | I | P | O | A | E                      -- five-stage chain [cit N11]
+  inductive Nut   | N | P | K | Mg
+  inductive Use   | seq | sto | reuse                    -- sequestration, storage, reuse [cit N3, N11]
+  structure Stream where
+    m : ℝ≥0            -- wet mass
+    w : Icc 0 1        -- dry-matter fraction
+    c : Icc 0 1        -- carbon fraction of dry matter
+    f : Icc 0 1        -- fossil share of carbon
+    n : Nut → ℝ≥0      -- nutrient mass
+  structure Step where
+    stage : Stage
+    owner : Actor
+    inp out : List Stream
+    rec : Record       -- entry in L
+Chain: I --P--> O --A--> E. States I, O, E. Maps P : I -> O, A : O -> E.
+Each stage carries a preorder ≼ (low to high: cost, quality, permanence) [cit N11].
+C(x) := m_x w_x c_x (carbon mass of stream x).
+
+K3 PROCESS FLOW [def; parameters emp]
+P : (b, Q_in) ↦ (h, pw, g, Q_out).  h hydrochar, pw process water, g gas, Q_out ≈ 100 °C heat.
+Operating window: T ≥ 180 °C, p ≈ 10 bar [cit N10].
+Carbon:     C(b) = C(h) + C(pw) + C(g).       η_C := C(h)/C(b).
+Mass:       Y_m := m_h w_h / (m_b w_b)        (dry basis; all yields state their basis).
+Nutrients:  n_b = n_h + n_pw.   N : pw ↦ (fert, pw'),  ρ_j := fert_j / n_pw,j.
+Energy:     ΔH_r < 0 (exothermic) [cit N1, N16, N26].   Q_in heats; Q_out exportable.
+
+K4 CARBON ACCOUNTING [def]
+Biogenic carbon: C_bio(h) := (1 − f_h) C(h)  [cit N12: fossil carbon excluded].
+Permanence weight π : Use → Icc 0 1,  π(reuse) = 0,  π(sto) = π_s,  π(seq) = π_q,  π_s ≤ π_q.
+Net removal of unit output: R := (44/12) π(u) C_bio(h) − e,  e ≥ 0 process, transport and energy emissions [cit N6].
+
+K5 VALUE CHAIN [def]
+Revenue points inside S [F1 ∩ S]: gate fee g_b (sign free [cit N10]), hydrochar p_h(u) m_h, heat p_Q Q_out, nutrients Σ_j p_j fert_j, certificates p_x R (u ∈ {sto, seq}).
+Cost: K := capex/period + opex + p_in Q_in + transport + pw treatment.
+Π(p_x) := g_b + p_h(u) m_h + p_Q Q_out + Σ_j p_j fert_j + p_x R − K.    Π_0 := Π(0).
+
+K6 AUDIT TRAIL [def]
+L : append-only set of records. Each step s and each handover (s, s') with owner(s) ≠ owner(s') emits a record signed by its owner.
+Certificate x := (R, u, path),  path : I -> E complete in L.
+Integrity:  (i) Traceable: x issued ⇒ path ⊆ L.  (ii) Unique: cert map injective on removal units.  (iii) Polycentric: ∀ actor a, a alone cannot amend L [cit N25, N28].
+
+DERIVED
+D1 [der] R > 0 ⇒ u ∈ {sto, seq}. Reuse is at best carbon-neutral.  USES K4.
+D2 [der] Π_0 ≥ 0 is independent of p_x. Certificates change the end use only: choose u ∈ {sto, seq} over reuse iff p_x R ≥ p_h(reuse) m_h − p_h(u) m_h.  USES K5. Matches [cit N25].
+D3 [der] Removal per tonne hydrochar ≤ 3.67 c_h w_h (1 − f_h). With c_h = 0.5 [cit N14]: ≤ 1.83 t CO2. The claim ≈ 3 t [cit N10] requires c_h w_h ≥ 0.82. Inconsistent premises.  USES K4.
+D4 [der] Contaminated inputs (f > 0) leave P admissible and lower R only.  USES K4.  [cit N12]
+D5 [der] Without K6 (i)–(ii), R is not attributable. Certificate value then has no quality floor (lemons).  USES K6.  [cit N7, N17]
+
+EXT
+E1 [conj] Decentral sizing: unit size trades scale economies against transport of b and h [cit N1, N10].
+E2 [cit N22] Cascade with U_F: η_C(system) up to 0.96. Chicory instance: residue 44.1 gC -> char 38.1 gC (η_C ≈ 0.86), pw 8.5 gC. Balance does not close (+2.5 gC). [emp]
+E3 [cit N24] Short hot hydrothermal route to oil. Outside P as defined.
+E4 [cit N27] Nutrient certificates on fert.
+E5 Pyrolysis as alternative P' for dry b. Complement, not substitute [cit N2].
+
+TEST
+T1 [emp] Carbon balance closure per run: |C(b) − C(h) − C(pw) − C(g)| / C(b) ≤ ε.
+T2 [emp] η_C, Y_m by feedstock class. Reconcile ≈1 [cit N2], 0.85 [cit N14], 0.10 [cit N26] by basis.
+T3 [emp] Net heat at steady state: Q_out − Q_in ≥ 0 tests exothermic autarky.
+T4 [emp] Π_0 ≥ 0 per feedstock at stated g_b. Prior: cost 170–250 €/t h [cit N10].
+T5 [emp] π_s, π_q: decay rate of h under each storage class.
+T6 [ops] Audit: inject duplicate certificate and incomplete path. L must reject both.
+
+OBLIGATIONS
+Verify all [cit] against primary literature. Resolve D3. Fix bases for all yields. F1 use requires act4carbon permission.

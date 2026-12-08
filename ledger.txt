@@ -1,0 +1,7 @@
+Hydrochar — Operational ledger
+v0.1 | 2026-12-08 | Claude
+Timezone: UTC
+
+2026-12-08
+H | Drafted kernel.txt v0.1 under engineroom constructor.txt. Two aspects on one boundary: process flow (K3) and value chain (K5, K6). Photosynthesis exogenous, fermenter and power plant coupled by interface only. Five-stage chain as ontology. Sources: hydrochar.txt N0–N29, F1 value cycle (© act4carbon). | Pending A:&GO. Open: D3 removal-per-tonne inconsistency, yield bases, F1 permission | v0.1 | SIM; no independent control
+H | Created strategy.txt v0.1. AMBITION A approved. | A:&GO on AMBITION only | v0.1 | SIM; no independent control
