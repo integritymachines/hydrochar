@@ -1,0 +1,1398 @@
+About hydrochar
+About hydrochar is a weekly newsletter about hydrochar.
+Sep 27, 2021
+For those unfamiliar with hydrochar, hydrochar is charcoal produced via the chemical process of hydrothermal carbonization. As the name suggests, it transforms biomass into char and other carbons in a process that includes water, heat – and pressure. Depending on the source biomass used and the process parameters we can end up with solid, liquid, or gaseous carbons.
+
+
+The wonderstuff known as wet biomass. Photo by Eric Huynh on Unsplash.
+In simple terms, hydrothermal carbonization imitates within a few hours the transformation of biomass into brown coal, which typically takes thousands to hundreds of thousands of years in nature.
+
+Hydrothermal carbonization is not new. It was first described by the later Nobelist Friedrich Bergius in 1912. A substantial scientific literature exists, and industrial-scale plants are in operation. It has received renewed interest in recent years for its potential to support a carbon-neutral or carbon-negative economy. In this it complements the similar dry biochar-producing processes like pyrolysis and torrefaction in that it eliminates the need for costly drying of biomass inputs.
+
+The goal of this newsletter is to give weekly updates about the potential, processes, and uses of hydrochar and hydrothermal carbonization. We try to summarize the academic literature, pinpoint new discoveries and describe the role hydrochar can play in a carbon-negative economy. We try to appeal to a general audience, no prior knowledge in chemistry is required.
+
+Some interesting articles
+Digging into the complex, confusing and contentious world of soil carbon offsets
+Hydrochar: A Review on Its Production Technologies and Applications
+Biochar from plant biomass of mire grasslands – Suitability of grasslike growth from landscape management for hydrothermal carbonization (in German)
+
+Follow us on Twitter: @hydrochar
+
+---
+
+Why tackle carbon rather than carbon dioxide?
+We might not be fighting the wrong enemy, but we might be fighting the enemy in the wrong guise.
+Oliver Beige, Fritz Keller, and About hydrochar
+Oct 04, 2021
+When we talk about carbon capture and storage (CCS), we almost always implicitly assume that the eponymous carbon comes in the form of carbon dioxide. After all, the emission of CO2 is blamed for global warming, so it makes intuitive sense to reverse the release of CO2 into the atmosphere.
+
+
+Abundant biomass. Photo by Glenn Carstens-Peters on Unsplash.
+Case in point was the extensive media coverage given to “Orca”, the Icelandic direct air capture (DAC) installation that went online a few weeks ago. Despite its rather pedestrian appearance, it captured the imagination of many climate advocates. DAC is also popular with prominent investors with even bigger installations about to become operative in the near future.
+
+But there's multiple reasons to question if this is the right approach, and if we're ever going to be able to scale DAC installations to a size where they can make a difference.
+
+Instead we should consider capturing and storing carbon in its more tangible, solid form as biomass, including biomass sludge. The established processes for dry (and dried) biomass are pyrolysis, torrefaction (“mild pyrolysis”), and for wet biomass the focus of this newsletter, hydrothermal carbonization (HTC).
+
+The reasons for our focus on solid biomass processes are, neatly summarized, the following.
+
+Energy usage. Unlike DAC, which requires significant amounts of energy to operate, HTC is exothermic. Once started, the process is self-sustaining and even creates a moderate amount of energy which can be captured.
+
+Location. HTC can be deployed decentrally, close to either the biomass source or the ultimate storage location. Orca-type installations will always require a combination of favorable environmental conditions, which limits the geographic locations where they can be deployed.
+
+Flexibility. Beyond sequestration, biomass processes can produce a range of intermediary products, which can also be introduced into a carbon-neutral or carbon-negative circular economy.
+
+Scalability. Ultimately, we should see dry or wet biomass processing plants installed at all places where biomass accumulates, from spent coffee grounds via fruit wastes to corn cob residues, or even sewage treatment plants. Economies of scale will ultimately decide the optimal plant size and the logistic ecosystem around it, but there are no environmental constraints limiting its deployable range. We may as well burn these bio-based raw materials, but we won't change a thing: no gram of CO2 will be removed from the atmosphere this way.
+
+Stability. Nature has demonstrated the principle: coal is stable in the soil as a deposit for millions of years. And so is sequestered char, keeping the carbon out of the atmosphere, and nourishing the soil and reducing the need for fertilizers. It also reduces the emission of greenhouse gases methane and nitrous oxides. Activated char also filters out pollutants and retains water to combat flooding.
+
+Over the next weeks we will dive deeper into the advantages of biochar sequestration, with a focus on hydrochar, and also discuss the state of the art and the required next steps for global scaling.
+
+---
+
+Biochar, hydrochar, or both?
+Comparing and contrasting the solid carbonization technologies.
+About hydrochar, Oliver Beige, and Fritz Keller
+Oct 11, 2021
+
+
+Bamboo biomass. Photo by JuniperPhoton on Unsplash.
+In last week's newsletter we discussed the key reasons to use solid carbon-based processes rather than CO2-based processes for carbon capture and sequestration. Today we're having a closer look at the various processes that can transform solid biomass into carbon end products – mostly char – and its differences and commonalities.
+
+Biochar or hydrochar?
+The processes we're interested in all produce char from waste biomass. Two of the processes, pyrolysis and torrefaction, are dry processes ideal for using dry biomass. The third process, hydrothermal carbonization (HTC) is ideal for wet biomass and typically produces wetter end products similar to lignite (brown coal) called hydrochar.
+
+As such, with different source materials and somewhat different end products, the processes differ in scope and are mostly complementary rather than competitive. Depending on the environment, we expect all three to catch on and find widespread adoption in the canon of carbon capture technologies.
+
+There are a few reasons why we put our emphasis on hydrochar and HTC rather than dry biochar processes. For one, wet biomass is ubiquitous and has few other current uses: grass cuttings, thinning and fermentation residues, sewage sludge, pomace and other wet plant residues tend to be low-value or even environmentally problematic byproducts of agricultural production. Compared to this, the original ingredients for torrefaction and pyrolysis: woodchips, dry wood or straw, have competing uses, so they might be expensive or hard to come by.
+
+In addition, hydrochar production via HTC has a much higher carbon efficiency: close to 100% of the carbon contained in the original biomass is converted into hydrochar. For pyrolysis, the typical rate for industrial plants is around 30%.
+
+Biochar and hydrochar?
+But beyond finding different uses for the solid carbon processes, there is also the option to use them both, as the example of magnetized bamboo demonstrates. In this recent study bamboo powder was turned into magnetic hydrochar via a succession of hydrothermal and pyrolytic carbonization. So it’s not exactly and either-or question, we expect more interesting and useful combinations to emerge.
+
+
+From bamboo powder to magnetic hydrochar. Illustration by the authors.
+Some more readings
+Deirdre Lockwood “Researchers turn fish waste into a coffee-scented biofuel” Chemical and Engineering News (2015).
+Jianhua Qua et al. “One-pot synthesis of Ca-based magnetic hydrochar derived from consecutive hydrothermal and pyrolysis processing of bamboo for high-performance scavenging of Pb(Ⅱ) and tetracycline from water” Bioresource Technology (2021).
+Natalie Wolchover “Work on Earth’s climate and other complex systems earns Nobel Prize in Physics” Quanta Magazine (2021).
+
+---
+
+The things we can do with hydrochar
+Hydrothermal carbonization uses ubiquitous wet biomass and turns it into a coal-like substance. But what can we do with this substance in order to achieve a carbon neutral or negative economy?
+About hydrochar, Oliver Beige, and Fritz Keller
+Oct 18, 2021
+
+
+Moors are successful carbon sinks. Hydrochar can be used to durably restore depleted moors. Photo by Nils Rasmusson on Unsplash.
+In the last two newsletters we tackled inputs (carbon, not carbon dioxide) and processes (biochar or hydrochar), but to conceive a carbon-neutral or carbon-negative economy we still have to find uses for our carbonization end product that are economically feasible, scalable, and contribute to a net reduction of carbon emissions.
+
+Luckily hydrothermal carbonization creates a range of outputs, from a substitute brown coal (lignite) via humus to liquid and gaseous fuel substitutes.
+
+Long-term and irreversible sequestration
+The ultimate and most pressing goal is to come up with economically feasible, scalable, and decentrally deployable ways to remove carbon once and for all.
+
+Conversion of biomass into difficult-to-degrade / unassailable elementary carbon.
+
+Deep-storage carbon sequestration: We can simply put coal back where it came from, by refilling deep underground mines.
+
+Bioaccumulation of toxic substances in plants, transformation to hydrochar and sequestration by means of deep-storage.
+
+Mid-term and reversible sequestration
+Not all carbon sequestration has to be irreversible. In part because we expect irreversible sequestration to be more costly and energy intensive than reversible sequestration strategies. “Mid-term” in this context captures a time frame of some fifty to a few hundred years, similar to the time horizon of a reforestation programme.
+
+Surface sequestration by refilling open pit mines, terraforming (moor reconstruction), and wastewater treatment.
+
+Restoration of farmland by using biochar as a durable soil ameliorant.
+
+Filler for construction and substitute building materials (carbon concrete).
+
+Carbon-neutral fuel substitutes and other immediate uses
+The use of hydrothermal carbonization for biofuels as replacement in power plants might be the most well-known and best-research application. After all, the original Bergius process was conceived to create a coal substitute. Other uses include:
+
+Cement production.
+
+Metal production (metallurgical furnaces) e.g. iron.
+
+Steam reforming for hydrogen production.
+
+Upcycling of waste biomass into high-end carbons such as supercapacitors.
+
+Over the next weeks we will spend some time detailing these use cases. The point of this short survey was to show that just like hydrothermal carbonization can take in a wide range of input materials, the outputs can be channeled into numerous uses, from carbon neutral to carbon negative.
+
+While research activity is thriving, it has yet to capture the public imagination. A major step forward would be the establishment of negative carbon credits, going beyond the current cap-and-trade model based on pollution allowances. Key is a reliable tracking of biomass, formation of the hydrochar and sequestration for a defined time to establish valid and tractable proofs of carbon removal.
+
+Further readings
+Fang et al “Minireview of potential applications of hydrochar derived from hydrothermal carbonization of biomass” Journal of Industrial & Engineering Chemistry (2018).
+Sharma et al “A comprehensive review on hydrothermal carbonization of biomass and its applications” Chemistry Africa (2020).
+Masomui et al “Hydrochar: A review on its production technologies and applications” Catalysts (2021).
+Zhang et al “Insights into biochar and hydrochar production and applications: A review” Energy (2019).
+
+---
+
+From biomass to hydrochar and beyond
+Hydrochar offers a dizzying range of applications, depending on the input biomass, the carbonization process, and the intended ultimate use of the char. We look at a few recent examples.
+About hydrochar, Fritz Keller, and Oliver Beige
+Oct 25, 2021
+
+In the last newsletters we looked at wet biomass as input, the various carbonization processes, and the available uses of hydrochar (and biochar) to enable a sustainable carbon economy. In this newsletter, we offer a few examples from recent research about how these components tie together. We will get back to these and other examples in more detail later, so consider this a teaser for future newsletters.
+
+Sedum alfredii to heavy metal recovery
+Sedum alfredii is a perennial herb in areas of Asia, especially in China. Its most attractive feature is that it a hyperaccumulator. It is able to absorb high amounts of heavy metals, especially cadmium and zinc. This makes it an intriguing plant to use in the recovery of heavy metal-contaminated lands (the so-called phytoremediation). For this to work, it’s important that we find ways to remove the metals from the plant after they have been absorbed.
+
+Hydrochar might offer a solution, as a recent paper by Jianwei Zhang et al proposed. In their most promising setup, they achieved removal efficiencies of 95.0% for cadmium and 89.3% for zinc, leaving behind a high-quality hydrochar that could be reused in agricultural sequestration as stable soil additive.
+
+
+Future pollution sensors. Photo by Philippe Gauthier on Unsplash.
+Orange peel into pollution sensors
+Citrus fruits are among the most cultivated fruits in the world, with oranges accounting for some 55 million metric tons alone. Notoriously, citrus fruits aren’t only rich in flavor, but also in waste. Orange peel waste alone makes up some 50% of the total fruit weight. Claudia Espro et al of the University of Messina investigated if this peel waste could be turned into a useful end product.
+
+Their experiment focused on producing high-performing electrochemical sensors for the detection of pollutants, in their case NO2 and dopamines. As their work showed, turning orange peel waste into hydrochar creates an economically attractive end product that could be, depending on application, also lead to mid-term sequestration as a stable solid carbon.
+
+And if that’s not enough, we can also turn orange juice into supercapacitor electrodes.
+
+Corn waste into clean drinking water
+Jae Wok Chung, now of ZHAW Zürich, tackled the problem of purifying polluted water in his Ph.D. thesis at IHE Delft. Using both corn waste, a ubiquitous waste product of one of the most intensively cultivated crops, and sewage sludge, he demonstrated that cheaply produced hydrochar can increase the efficiency of sand columns in removing human pathogen from 20-70% to 90-99%.
+
+This research was augmented by Kandis Leslie Abdul-Aziz and her colleagues at UC Riverside. In their research setup, corn waste-derived activated hydrochar managed to remove 98% of the pollutant vanillin from water.
+
+Beyond the upcycling of agricultural waste, recent research also managed to employ hydrothermal processes using more pedestrian waste products of human civilization: cigarette butts, car tires, or chicken poop. We will have a special newsletter devoted to this end of the spectrum in the future.
+
+---
+
+Remoorestation: recreating peatlands with hydrochar
+Reforestation is a major component of most carbon capture strategies. But how about bringing back peatlands?
+Fritz Keller, Oliver Beige, and About hydrochar
+Nov 01, 2021
+
+Peatlands, coming in a variety of forms such as moors, bogs, (quag)mires, muskegs, or fens, are characterized by the prevalence of peat (also known as turf): organic matter in various stages of decomposition under various conditions, from tropical to arctic, from lowlands to mountainous highlands, from waterlogged to (comparatively) dry, from hardy grasslands to boreal swamps. Peat formation is typically the first step in the natural creation of coal.
+
+Swamp-like, wet habitats consisting mainly of grasses, moss, and peat are called peatlands or bogs. They are important ecosystems. For peatlands to function, a constantly high water level is required. Raised bogs (peat bogs or upland moor) are formed above the groundwater level and are fed exclusively by rainwater. Since this contains few nutrients, few animals and plants live in these areas. Fens and mires (low moors) on the other hand are suffused by groundwater and are very rich in species and nutrients.
+
+
+Viru bog in Estonia. Photo by Stefan Hiienurm on Unsplash.
+Over the course of millennia, peatlands have become a gigantic carbon store. Every year, peatlands worldwide remove 150-250 million metric tons of carbon dioxide from the atmosphere. Characteristically and in contrast to forests, the CO2 absorbed by the plants growing on peatland remains fixed in the peat after they die. Although they cover only 3% of the earth's terrestrial surface, they bind one third of terrestrial carbon in their peat layers. That’s about twice the biomass stored by forests, even if forests cover ten times as much of the global landmass.
+
+The problem with peatlands, however, is that they are an endangered species: they are drained, used for agriculture and, particularly fatal, fertilized with nitrogen. Nitrogen-enriched peat begins a decomposition process similar to composting and the carbon contained is released again as CO2 and, even worse, as methane.
+
+Many peatlands in cultivated and industrialized areas have lost their property as carbon sinks; instead, they have or at risk of becoming strong emitters of carbon compounds. We have to accept: Carbon sequestration in peatlands is a reversible process. It is very important to stop this process, and some governments are already enacting protection programs.
+
+Remoorestation: Creating new carbon-rich ecosystems from hydrochar
+Sequestering carbon as hydrochar (or biochar) offers an effective alternative to peat. Peat is much easier biologically activated than char and forms only metastable carbon sinks. Hydrochar and biochar are much less susceptible to biological degradation and are suitable to store carbon for long periods of time.
+
+Protecting the current peatlands should have the highest priority in any global carbon strategy, in particular because they also represent a key tipping point in climate change. But the alternatives with more converted organic material as hydrochar and biochar, with their greater robustness against biodegradation, should get the attention they deserve.
+
+Peatlands can only develop (or be created) where sufficient water is available. Conditions promoting peatland growth are found mainly in North America, Northern Europe, South America, North and South-East Asia and the Amazon basin. Parts of Russia, Alaska and Canada are particularly rich in peatlands. Peatlands of all kinds cover a total area of four million square kilometers, or about 3% of the Earth's land surface.
+
+An emerging problem is that global precipitation is shifting geographically, so areas that previously had enough water to form peatlands are now drying out and peatlands are degrading. Other areas receive more water now but don’t have enough biomass build-up to form peatland. This is where biomass has to be accumulated to compensate for the peatlands disappearing elsewhere, and this is where hydrochar production has the most potential to make an immediate difference.
+
+Further readings
+Faizal Parish et al “Assessment on Peatlands, Biodiversity and Climate change: Main Report” UNEP, Global Environment Centre & Wetlands International (2008).
+Fred Pearce “Why ‘Carbon-Cycle Feedbacks’ Could Drive Temperatures Even Higher” Yale Environment 360 (2020).
+Michael Röhrdanz & Rainer Buchwald “Biokohle aus Moorgrünland-Aufwüchsen – Eignung grasartiger Landschaftspflege-Aufwüchse zur hydrothermalen Carbonisierung” (“Biochar from plant biomass of mire grasslands – Suitability of grasslike growth from landscape management for hydrothermal carbonization”), Naturschutz & Landschaftsplanung (2017).
+
+---
+
+Climate action, actionism, and cognitive dissonance
+Delaying the decision on "do we need to do anything at all about carbon dioxide" can have knock-on effects for the decision on "what exactly do we need to do about carbon dioxide".
+Fritz Keller and About hydrochar
+Nov 08, 2021
+Global climate politics is a practical example of multiple cognitive dissonance.
+
+Cognitive dissonance arises when a decision is taken that later turns out to be wrong (in our case, realizing that doing nothing about the climate issue was wrong) and, on the other hand, when one becomes aware that something one has started is becoming more strenuous or unpleasant than expected.
+
+
+Photo by Devin Avery on Unsplash.
+It is not uncommon to work with bogus solutions that cannot contribute decisively to solving the problem but leave the positive feeling that one is resolving the cognitive dissonance through activity and precisely these bogus solutions.
+
+In the case of the climate issue, it is probably above all the many well-founded tightening of limits for the emission of greenhouse gases. If you don't know how to get all the CO2 out of the atmosphere to meet the limits by a certain date, it doesn't help much to make the limits even stricter. That doesn't really bring us any closer to the solution.
+
+To use an analogy: If I decide to lose 10 pounds by Christmas, but I keep eating chocolate, and when I get into a state of cognitive dissonance and decide that I'd better lose 15 pounds, it's immediately clear that it's not going to get any better. Continuing to dig coal out of the ground and burn it while at the same time setting ever more ambitious climate targets is precisely this kin of cognitive dissonance. And climate protection projects that look great on paper (and in newsclips) but are far too inefficient or energy-consuming in practice, such as some synthetic fuels, do not bring us any closer to a real solution.
+
+At the same time, there are technologies that have the potential to really get things moving, besides the consistent renunciation of non-renewable energy sources (coal, oil, gas). CCS could be one such solution, but it comes with a long list of drawbacks.
+
+Carbon capture installations lead to massive loss of efficiency in power plants.
+
+Suitable storage sites are not available everywhere fossil fuels are burnt; the CO2 has to be transported over long distances, including in yet-to-be-built pipelines.
+
+No one wants large quantities of liquefied or compressed CO2 in their neighborhood (on shore).
+
+CO2 cannot be introduced into the oceans because the water becomes acidic (calcifying organisms such as mussels and corals can no longer build up calcium carbonate shells and skeletons) and oxygen-deficient zones develop.
+
+It is not possible to capture the CO2 at all if the producer is non-stationary, which includes pretty much all vehicles.
+
+It would now be necessary to launch less energy-intensive processes to compensate for emissions. This could be, above all, the arbitrarily scalable sequestration of biochar and, above all, hydrochar from biomass.
+
+However, it is particularly important that stringent documentation of the sequestration of carbon is carried out in order to be credible. For example, the origin of the biomass, the conversion by means of pyrolysis or HTC processes and the energy consumed and CO2 released in the process, as well as the type and quality of storage must be documented and certified.
+
+Only then can these certificates have real meaning and credibility. But then we will have an instrument to work concretely on the climate crisis and to recapture the carbon that has been released so far. And also to refrain from too costly or dangerous processes and instead compensate safely and reliably.
+
+In next week’s newsletter, we will discuss how to design carbon markets to ensure that the certified activities aren’t just greenwashing.
+
+---
+
+Carbon markets: Accounting for thick air
+If we build the carbon offset market, will they come? We might want to gain a deeper understanding of what we're trying to trade first.
+Oliver Beige and About hydrochar
+Nov 15, 2021
+
+Carbon markets are not a novel idea. Indeed, one might say that the idea to use markets to allocate carbon emission rights stems from an era when the slogan “market fixes this” was as ubiquitous as “blockchain fixes this” was in 2017. Turns out few things are as straightforward as they seem on first sight.
+
+
+Photo by Marek Piwnicki.
+We can blame the Coase Theorem for this, or more precisely the famous (mis)interpretation of the Coase Theorem popularized by George Stigler which we might call the “Stigler truncation”. In its original inception, Ronald Coase proposed that in the absence of transaction costs, participants can frictionlessly find an optimal allocation of rights in markets with externalities — pollution being the prime example of such an externalities.
+
+Coase’s aim was to imply, seeing that we rarely ever reach those perfect allocations in the real world, that we don’t live in a world were transaction costs are close to zero.
+
+His Chicago colleague Stigler was so enamored with the frictionless conclusion that he all but skipped the second part when he coined the term “Coase Theorem” — hence Stigler truncation — much to Ronald Coase’s dismay.
+
+Turns out the things we encounter on the way to establishing a perfect carbon emissions market can be bracketed under the term “transaction costs”, and we know quite a bit more about them now than we did when Coase and Stigler had their fallout.
+
+Designing better carbon markets
+Transaction costs, often termed “the costs of running the market system”, come in three different flavors: before, during, and after an exchange takes place.
+
+“Before” captures all the costs and efforts undertaken to come to an agreement what should be exchanged. “During” captures all the logistical details of the exchange — currently in stark relief due to ongoing supply chain bottlenecks. Finally, “After” captures the complexities arising when an exchange did not conclude as expected, and the parties need to resolve their dispute.
+
+As it turns out, all these factors come into play for carbon markets. In a carbon market, a polluting activity is exchanged — directly or indirectly — for an offsetting activity. Our hope is that these activities at least balance each other out, so that we manage to create a carbon-neutral or carbon-negative economy.
+
+These two processes, pollution and offset, typically started in the past and conclude in the future. More to the point, their consequences might not be fully revealed until very long into the future — one or even many human lifetimes. By virtue of this fact, all carbon credits are automatically futures.
+
+The idea of creating a market is to match these activities so they cancel each other out environmentally, and to find a price that matches the environmental cost of the polluting activity and the benefit of the offsetting activity.
+
+Creating these markets did not go off without a hitch. “A picture emerges of international carbon markets as a hasty marriage of science of climate change and economics of emissions trading, spurred on by political pressure to reach an international climate agreement.” (Calel 2011).
+
+Like regulatory compliance markets, voluntary carbon markets have gone through their own boom-bust cycles, but are now seeing renewed interest, especially in the wake of increasing consumer pressure on corporations to clean up their act, and the inevitable motivation for political parties to court these voters.
+
+There is a certain aspiration in the world of online markets that the only thing needed to create a market platform is the matchmaking algorithm, and certainly buyers and sellers will gravitate towards the opportunity. This aspiration has been the graveyard of many a platform startup, and chances are that, unless they're designed properly, voluntary carbon markets will share the same fate.
+
+Before trading, establish what is being traded
+While the ultimate goal might be clean air, what customers are looking to buy on a carbon offset market is a clean conscience, while largely continuing their consumption habits. To make sure that these two things match is ultimately the task of the market operator, or the market will inevitably descend into a lemons market: honest but expensive offsetting activities will be pushed out by cheap decarbonization theater.
+
+What is needed to prevent such a scenario is the emergence of a threefold accounting mechanism, either as a self-enforced consensus among all market participants, or as a regulatory framework. For those who do not want to wait for state regulation to take over, designing a certification process should start around three activities.
+
+Development and application of a standard for negative certificates, ideally across borders
+
+Secure tracking and full disclosure of the process details, to prevent double counting
+
+Verification of this process and transformation into tradeable certificates, recording the carbon equivalent and the predicted permanence of the offsetting activity
+
+Secure tracking of emissions and negative emission certificates beyond the certification
+
+Only then we should start thinking about building the market itself.
+
+Further readings
+Stephan Wolters, Stella Schaller, Markus Götz “Voluntary CO2 offsetting through climate protection projects” Umweltbundesamt Deutschland (2018).
+Isabelle Gerretsen “How trading CO2 could save the climate” BBC Future (2021).
+Raphael Calel “Climate change and carbon markets: a panoramic history” Grantham Research Institute on Climate Change and the Environment (2011).
+Laura Dyer “Are voluntary carbon markets worth the hype?” Medium (2021).
+Stephen Lacey “The new wave of carbon offsets: Is this time different?” Greentech Media (2020).
+
+---
+
+From Glasgow to Delhi to Sharm El-Sheikh
+If we want to kickstart decarbonization until next year's COP 27 conference, we have to learn how to build solutions that work outside industrialized countries: We have to learn how to underengineer.
+Oliver Beige, Fritz Keller, and About hydrochar
+Nov 22, 2021
+
+If we were to summarize the various responses to last month's COP 26 conference in Glasgow, “the expected disappointed” might sum up the majority of informed sentiments.
+
+Amidst a smattering of positive news, including steps towards international standards for carbon markets, negative signals such as the last-minute change in wording from “phase out” to “phase down” coal power plants at the behest of India, stand out.
+
+Closer to our own interests, hydrochar and hydrothermal carbonization were all but non-existent during the conference, and even pyrolitic biochar (pyrochar) received only a sideways glance. Despite remarkable research advances, the hopes of industrialized countries is still in high-tech, often overengineered, solutions.
+
+
+Photo by Alfred Kenneally.
+The case of India
+But the case of India proves that overengineered solutions won't get us closer towards the 1.5 degree goal. Seven of the ten biggest countries by population are in the “high” or “mid” brackets of the Human Development Index, projected to see rapid industrialization and energy-intensive lifestyle improvements in the near-to-mid future. For such a country the question often boils down to “coal power or no power”, with an obvious answer.
+
+Currently India’s air is polluted in a way that it is harmful to breathe. Air pollution lockdowns were established in some areas as the concentration of tiny pollution particles (PM2.5) exceeded the safe level by a factor of 30 over a 24-hour period. In particular in densely populated northern India the air pollution spikes in autumn due to the burning of crop residues on the agricultural used fields.
+
+Burning of crop stubble is a fast and easy way to get rid of these residues and to kill germs attached to them; but, as we can see with the air pollution, it is more than just a nuisance: it kills people breathing polluted air. And it is a waste: it is a waste of organic matter that could be used for a better planet. How so?
+
+The organic matter was collected and accumulated in the crops by means of photosynthesis. The plants collect carbon dioxide and the energy of the sunlight and form carbohydrates like sugars, starch and cellulose and other substances like lignin. We only use a fraction of the crops: the seeds like corn, wheat, etc. To burn these residues means that the carbon dioxide is released together with the particular matter and smoke into the atmosphere.
+
+Burning these residues causes the carbon dioxide to be immediately released back into the atmosphere together with the smoke. So for the environment protection 2 times bad: the carbon dioxide is there again and in addition we have locally high particulate matter values.
+
+A better idea
+By collecting the crop residues, carbon can be produced decentrally and easily by applying pyrolysis or HTC in simple plants. This yields biochar (pyrochar or hydrochar), which can have multiple uses for climate protection:
+
+Either apply it directly to the fields again and deposit the carbon previously bound by photosynthesis together with the remaining mineral nutrients into the soil. The carbon is permanently removed from the atmosphere and now improves the soil in terms of water-holding capacity, structure and the ability to store nutrients.
+
+The biochar obtained is fed to livestock as an admixture in the diet. In this way, ruminants become healthier and emit significantly less methane. The dung of the animals can then be returned to the fields and the unchanged excreted biochar additionally improves the soil.
+
+Biochar can also be used as an energy source. The carbon is released again as carbon dioxide but it can save the use of fossil coal, for example in power plants, blast furnaces and cement factories. And the biochar is much lower in pollutants than the fossil coal.
+
+Where dry biomass is abundantly available, pyrochar is the first, low-tech alternative to burning agricultural residue. In wetter climates, especially where farmers have to fend off invasive species, turning wet biomass into hydrochar might be the better fit.
+
+Between the two, decentrally deployable and comparatively low-tech solutions, a country like India with depleting soils and emerging energy needs can turn biomass into soil ameliorants, biofuels, and potentially even become a net exporter of carbon offsets.
+
+Further reading
+Sandhya Ramesh “Biochar could be the solution to crop burning that Indian farmers were waiting for” The Print (2019).
+Md. Azharul Islam, Md. Sharif Hasan Limon, Marija Romić & Md. Atikul Islam “Hydrochar-based soil amendments for agriculture: a review of recent progress” Arabian Journal of Geosciences (2021).
+Sivaprasad Shyam, Jayaseelan Arun, Kannappan Panchamoorthy Gopinath, Gautam Ribhu, Manandhar Ashish & Shah Ajay “Biomass as source for hydrochar and biochar production to recover phosphates from wastewater: A review on challenges, commercialization, and future perspectives” Chemosphere (2022).
+
+---
+
+About hydrogen
+Recently, there has been an incredible amount of hype surrounding the hydrogen economy. Is this hype justified or is it another misguided development in energy and resource policy?
+Fritz Keller and About hydrochar
+Nov 29, 2021
+
+The hydrogen economy pivots around hydrogen as an energy carrier. It is touted as a means to overcome resource scarcity in fuels and combustibles and to open up new options for energy storage.
+
+
+Photo by Federico Beccari.
+The (unsustainable) state of the world
+In the transformation of the energy economy, we are facing a fundamental challenge. Until now, it was easy to extract primary energy from the earth in the form of fossil fuels: oil, coal and gas, and use them more or mostly unaltered as an energy source. In the case of crude oil, some refining was necessary depending on the end product, and ship diesel, petrol, or kerosene were ready for use, especially in transportation.
+
+We must now say goodbye to this way of working if we do not want to pollute the atmosphere with more CO2 (and methane) and if we want to achieve our climate goals.
+
+This means the fundamental and revolutionary challenge will be that we generate primary energy from renewable sources (wind, solar, tidal, geothermal) and then convert this energy into an energy carrier. A difficult undertaking because we need to manufacture or convert a substance from electrical, thermal or mechanical energy so that we can transport, handle, transfer and store the energy it contains and then release it again at the push of a button.
+
+And yes, one option is to produce hydrogen: Using electrical or thermal energy to split water through electrolysis and use the hydrogen as an energy carrier. That already works and could be scaled up, in particular in the more long-term time frame.
+
+The (dismal) economics of a hydrogen economy
+But there are a few serious disadvantages. Hydrogen is unsuitable as an energy carrier because its density is one of the lowest of all materials on earth and its volatility is very high. And it doesn't matter whether it is gaseous or liquid. This means that the energy density obtained is very low and the tanks have to be very large, leak-proof and safe. All quite complex.
+
+The next problem is the ridiculously high electrical energy consumption for the production of hydrogen and the very low energy efficiency of the overall process, which makes it unattractive both energetically and economically.
+
+Let's take a look at the processes for mobility e-fuel and fuel cell drives as examples. Consider 100% primary energy, which is obtained as electricity from wind or solar power. This electricity is used to split water into hydrogen. For this purpose, we can estimate the conversion efficiency into direct current of suitable voltage as 90% and the efficiency of the electrolysis process as 80%. Now we have obtained hydrogen, from the 100% primary energy there is still 72% left. Now there are two separate paths, for e-fuel and fuel cells.
+
+The calculation for e-fuel:
+Energy efficiency in conversion to methanol and then to petrol: 45%.
+
+Transport: 95%
+
+Efficiency in combustion engine: 40%
+
+Useful power at the wheel: 72% × 45% × 95% × 40% = 12% of the original energy.
+
+It doesn't look much better with fuel cell:
+Liquefy hydrogen for transport and storage: 85%
+
+Compressing to 700bar for the vehicle's tank: 90%
+
+Fuel cell efficiency: 40%
+
+Efficiency of electric motor: 95%
+
+Useful power at the wheel: 72% × 85% × 90% × 40% × 95% = 21% of the original energy.
+
+For comparison: battery vehicles today already achieve efficiencies of 70–75% of the primary energy.
+
+One can now argue, as is often done, that we have wind and solar power surplus and thus have a clever storage option here and that efficiency does not play a role. One can only reply that we do not have any energy left over.
+
+If we look at the fact that, for example, Germany has a total energy consumption of 13106 petajoule in 2018 and only 1804 petajoule is generated from renewable sources, everything else from fossil sources and nuclear power, then inefficient use of energy is not permissible. We should do everything we can to get a smart grid with efficient storage before we spend precious primary energy senselessly on inefficient processes.
+
+But how will the vehicles of the future run if e-fuels and fuel cells are not the solution?
+
+A more pragmatic proposal
+For light vehicles like passenger cars, it will be battery. That is already a fixed goal. Trucks have a much longer road ahead, figuratively and literally, and might never really run on batteries. Should we then scrap all the vehicles with combustion engines and write off the energy consumed in their manufacture?
+
+Certainly not. We have to be pragmatic here and keep them running for the time being. Yes, with fossil fuel. And compensate for the CO2 emissions so that the overall accounting balanced out to zero.
+
+What should be done to achieve this? Capture CO2 directly and store it? Also an inefficient and rather unsafe process. Planting trees? This certainly not the thing that helps long term, as we already pointed out in this newsletter. The carbon will soon be released again once the trees decay or burn.
+
+The safest option is to use hydrothermal carbonization to produce storable carbon from bio-based residues and to store it permanently in a stable form. This can protect us from inefficient processes during the conversion period.
+
+In the long run, a hydrogen or better methanol economy will certainly also make a contribution. But neither offer an attractive short-term prospect. Here, compensation should play a much more important role – of course only if it is reliable, permanent and secured with accountable certificates.
+
+Further readings
+“Creating the new hydrogen economy is a massive undertaking” The Economist (2021).
+Gerben Hieminga, Nadège Tillier “High gas prices triple the cost of hydrogen production” ING Think (2021).
+Dirk Asendorpf “Die Mär vom Wasserstoff” Die Zeit (2004).
+Christoph Heinemann, Peter Kasten “Die Bedeutung strombasierter Stoffe für den Klimaschutz in Deutschland” Öko-Institut (2019).
+Jens Perner, Michaela Unteutsch, Andrea Lövenich “The future cost of electricity-based synthetic fuels” Agora (2018).
+
+---
+
+Is hydrochar economically feasible?
+Is there a business case for hydrochar? We do a quick back-of-the-envelope calculation.
+Fritz Keller and About hydrochar
+Dec 06, 2021
+
+Is there a business case for hydrochar?
+Over the last few weeks we expressed strong reservations about a number of headline-gathering but technologically, environmentally and economically questionable prestige projects in the carbon capture space. This triggers the (fair) counter-question if we have any evidence that hydrochar production and sequestration can ever be economically feasible.
+
+We offer a quick run-through why we are confident based on the calculations done over the last ten years that hydrothermal carbonization can reach a break-even below current market prices for carbon offset certificates.
+
+Even if this market does not stabilize at or above current prices, hydrochar has a number of promising alternative uses for a carbon-neutral economy. A carbon offset market is an important feature to reach a carbon negative economy, but it is not a necessary feature to make hydrochar production economical. We can still go carbon neutral now and carbon negative later, once the market is up and running.
+
+
+Photo by Annie Spratt.
+Hydrochar needs some inputs:
+
+Biomass
+Biomass can be of almost any kind of origin, with biomass also having to option to be used in the production of pyrochar via pyrolysis or torrefaction. Potential substrates are:
+
+Wood residues (sawdust, wood residues from tree felling work, roots, etc.)
+
+Coconut tree sawdust, wood and coconut husk residues
+
+Green waste: lawn cuttings, hedge cuttings, tree cuttings, residues from invasive plant species like water lily or lotus
+
+Agricultural byproducts: digestate, grape / distillation / brewing residues, straw and hay, Rape plant stems, maize cob, silk cotton hull, bean-pods waste, olive mill waste, sugar cane or agave bagasse, citrus peel and pressing residues, pomace, distillation, brewing, or fermentation residues
+
+Pretty much any kind of farm manure, poultry, pigs, and cattle being the obvious ones
+
+Sewage sludge
+
+Heat
+Waste heat above 200°C from sewage or bio gas power plants, waste incineration plants etc.
+
+Equipment
+A production plant capable to heat the wet biomass to above 180°C at approx. 10 bar pressure and supporting infrastructure — continuously, semi-continuously or as a batch process —, ideally portable to avoid transportation costs.
+
+A major cost advantage is that hydrothermal carbonization can be implemented in small, local plants close to the biomass source. Ultimately we will see economies of scale from bigger production plants, but cross-country supply pipelines don’t seem necessary.
+
+Outputs
+Hydrochar of varying carbon content (depending on substrate)
+
+Waste heat of approx. 100°C
+
+Waste water containing most of the nutrients of the substrate
+
+The least valuable products formed in this process are waste heat and waste water. The former is still useful for some mundane tasks like drying processes or heating residential buildings or public swimming pools. The latter can be used do enhance performance in biogas plants or to recover the nutrients like phosphorus, potassium and nitrogen compounds.
+
+The most valuable product in the process is hydrochar itself. It can be used to replace classical fuels in power plants and cement production, without or with less problematic salts that reduce melting temperature of the ash ( which currently prevents the wider use of fuels from biomass), for agriculture or to compensate carbon dioxide.
+
+What is the total economic cost for producing hydrochar?
+That is not that easy to answer. It depends on local conditions, transport costs, energy costs, capital depreciation, capacity utilization, and of course the cost of the biomass substrate.
+
+There are substrates that have very clear costs (wood), are cost-neutral (grass cuttings) or are even paid for (sewage sludge). With a plant that has not yet been optimized, prices of 250€ per (metric) ton of hydrochar are already possible for green waste today. If the process is optimized, less than 170€ can be easily achieved.
+
+If one uses raw materials that have a disposal price above 100€ per ton, this cost can be pushed well below 100€. An even lower price is rather tricky, as the process water has to be treated more intensively.
+
+What could we possibly get in return?
+If we look at the current prices for CO2 certificates, it is clear that they have risen significantly in recent years. From an initial price of around 20€, we have now reached over €70. And the curve is still rising, and the price will rise even further due to the structuring of emissions trading, as certificates are becoming more scarce.
+
+One ton of hydrochar can compensate for about 3 tons of CO2. This means three times 70€, so you end up with a price of 210€ per ton of hydrochar. This can already be achieved today.
+
+We can safely assume that the production costs will continue to fall in the future due to the installation of larger plants, decentralized deployment, a broader selection of substrates, the increased production of biogas in biogas plants with more excess waste heat, and most importantly, a steep learning curve from developing improved processes and end uses for the right biomass substrates.
+
+This all shows the enormous potential of hydrochar. Very few technologies start out being close to or even above break-even.
+
+Does hydrochar have a business case? Yes definitely!
+
+Further readings
+Gerd Eberhardt et al “Rentabilität der Hydrothermalen Karbonisierung unter besonderer Berücksichtigung von Transportkosten” (Rentability of hydrothermal carbonization under special consideration transportation costs) Berichte über Landwirtschaft Hamburg (2011).
+Regina Blümel et al “Endbericht Integrierte Verwertungsanlage und Strategie für kommunale Biomasse” (Final report integrated utilization plant and strategy for municipal biomass) DBFZ Deutsches Biomasseforschungszentrum for HTC Hallesche Wasser und Stadtwirtschaft (2015).
+
+---
+
+Hydrochar: the spectrum of possibilities
+Hydrothermal carbonization offers a wide spectrum of possibilities for carbon-neutral or carbon-negative economies. In this newsletter we offer a framework how to assess and evaluate all the options.
+Oliver Beige and About hydrochar
+Dec 13, 2021
+
+Over the last few weeks in this newsletter, we tried to advocate for hydrothermal carbonization, a technical solution to the carbon emissions problem that is simple to implement, including decentrally in emerging economies, relies on well-established chemical processes, and offers a range of end products that can be returned into a carbon-neutral economy or sequestered to enable a carbon-negative economy.
+
+The array of possibilities can be quite dizzying, so we want to use this week’s newsletter to present a structure that helps us sift through the available options and formulate a strategy of what we should do now, what we can do later, and what we should avoid entirely for lack of a perspective.
+
+A simple framework
+Our framework consists of a five-step flowchart: three stages (“input”, “output”, “end product”) connected by two transformations (“process” and “application”). Each step can be mapped out from “low” to “high”, typically translated as low cost to high cost, low quality to high quality, simple to complicated.
+
+A simple flowchart.
+1. Inputs -> 2. Processes -> 3. Outputs -> 4. Applications -> 5. End Products, all from low to high quality.
+
+1. Inputs
+Our primary claim is that we're better off focusing on solid biomass rather than carbon dioxide. Solid biomass includes sludge and other wet biomass, from grape residue to invasive water plants to chicken poop, all rich in carbon.
+
+This is also the first factor to categorize our inputs, from “low” to “high”: biomass comes in different qualities, and roughly speaking, the higher the quality, the higher the cost and the more limited the supply. Sewage sludge and contaminated biowaste would certainly make up the low end of the spectrum, as we might have to consider the contaminants in the process or ultimately in the storage.
+
+Wet biomass is best processed via hydrothermal carbonization, dry biomass such as woodchip is better suited for dry processes such as pyrolysis or torrefaction.
+
+Ultimately we envision a carbon economy where these processes are combined to maximize the range of usable inputs.
+
+2. Processes
+The primary focus of this newsletter is hydrothermal carbonization (HTC) of wet biomass into hydrochar. Our more general focus is carbonization of solid biomass, wet or dry, into biochar. This includes dry processes like pyrolysis or torrefaction.
+
+We consider hydrothermal carbonization as the “lower quality” of the processes. This might sound counterintuitive, but it has distinct advantages when it comes to creating a decentralized carbon economy.
+
+We’re dealing with cheaper, more ubiquitous biomass, we offer a process that is simple to implement even in emerging countries, and we produce an output that is more amenable to a range of applications, from sequestration to terraforming to biofuels, than the higher-quality pyrochar.
+
+Scaling dry processes will ultimately run into problems procuring high-quality dry biomass, which has other economic uses. Most of our inputs can be considered waste with little or even negative economic value.
+
+Ultimately we see all processes that turn solid waste biomass as complementary and necessary to create a solid carbon economy.
+
+3. Outputs
+The output of our carbonization step, and the intermediate product of the whole process flow, is biochar — charcoal from biomass. We generally call dry biochar “pyrochar” and wet biochar “hydrochar” to differentiate the two main process types.
+
+For most of the applications we consider, pyrochar can be considered the “higher quality” intermediate product compared to hydrochar. This might be a major reason why it attracts more attention, but ultimately this might work to its disadvantage for carbon storage projects.
+
+High quality intermediate products produced from high quality biomass lend themselves to high quality industrial uses, so the economic rationale to sequester them is much smaller, and the overall window of making a carbon-negative economy feasible based on pyrochar alone is much smaller — and this is before even taking to account that the carbon efficiency of HTC is much higher than that of pyrolysis (up to 100% vs 30%).
+
+4. Applications
+Applications are all the things we can do with char, from industrial uses to transformation into biofuel and biogas to storage and sequestration. Our main focus here is on storage and sequestration, but as we noted before, the fact that re-used biochar (hydrochar or pyrochar) can contribute to a carbon-neutral economy makes it an intriguing economic proposal even where a carbon-negative storage is not yet feasible.
+
+Often used synonymously, we use storage for mid-term, reversible carbon deposits and sequestration for long-term, hard-to-reverse carbon deposits.
+
+Although our ultimate goal should be to find technologies that rebalance carbon emissions indefinitely, a fast and comprehensive carbon strategy contains a portfolio of storage and sequestration strategies. Reusing char in agriculture might make more sense than overengineered, energy-intensive attempts to push CO2 deep underground. There is no guarantee that highly complex industrial processes get us to a 1.5 degree goal faster than many simple, easy-to-implement, decentralized solutions.
+
+5. End products
+The end product or end use of our process is either sequestered, stored, or re-used char. None of these are in a strict sense end states in a circular economy, even long-term sequestered carbons can ultimately be released again, but for our purposes we consider them the end of our process flow.
+
+Our spectrum from “low” to “high” goes both from short-term to long-term storage, mainly driven by the stability of the char in the environment until it gets released into the atmosphere, and from low quality to high quality char, from contaminated char to highly stable char suitable for agricultural use.
+
+Again, hydrochar sits somewhat below pyrochar on this spectrum.
+
+The whole process
+A major reason why we mapped out the whole process is that — if we want to design a functioning market around negative carbon credits — we also have to map, record, and audit the whole process in digital form. This includes both the specific technical details and the owners of each step.
+
+Mapping out the process is both a key prerequisite of creating transparency in the market and to start a long-term data collection to find the most efficient processes, applications, and end uses for the available biomass.
+
+This is by far the most promising path to a balanced carbon economy.
+
+---
+
+What to do with plastic waste
+Composting is not a feasible way to remove ubiquitous plastic from waste biomass. Hydrothermal carbonization and hydrochar sequestration can help.
+Fritz Keller and About hydrochar
+Dec 20, 2021
+In recent years, many attempts have been made to create closed cycles in waste management.
+
+
+Photo by Nariman Mosharrafa.
+For example, plastic collection systems have been set up to collect the plastic again and then recycle it. This has not always worked well, largely due to quality deficiencies of the raw materials — but it was at least a start. Similar projects were attempted in the area of biological waste.
+
+The biodegradable fractions and such as plant waste, leaves from the streets and especially organic waste from households were turned into compost in large composting plants. In itself, it is a very good idea to close this cycle and to use the compost obtained as a substitute for peat or to improve the soil.
+
+The problem with compost
+Unfortunately, however, there is a problem with the above-mentioned raw material. Very often the organic waste is mixed with large amounts of plastic packaging (some of which is labelled as compostable), meaning it was not possible to produce truly plastic-free compost, regardless of which screening and separation methods were employed.
+
+The compost from composting plants inevitably contains some percent of plastic — especially microplastic due to the shredding of the raw materials — so that this microplastic has ended up on agricultural fields and in gardens where the compost is used.
+
+Anyone can take a look at such compost under a microscope and see how many microplastic particles are in it. And that is certainly a problem both for biological agriculture and environmental protection.
+
+Hydrothermal carbonization (HTC) makes it possible to convert these contaminated biogenic raw materials into hydrochar in the way we describe before.
+
+Some of the plastic remains (polyolefins) and some is broken down, such as PET and polylactic acid. All in all, they do not interfere with the hydrothermal carbonization process. If the intention is to sequester the carbon obtained anyway, i.e. to store it, then the plastic does not interfere.
+
+The most important thing to take into account is that part of the carbon comes from fossil sources (the part that comes from the plastic) and should not be taken into account when creating carbon-negative certificates.
+
+Thus, it would be possible to use low-grade waste streams that are neither entirely bio-waste nor entirely plastic waste. And it would be ensured that these plastics do not enter the environment in an uncontrolled way and pollute it with microplastics.
+
+The same applies to waste streams like the ones you have near the ocean.
+
+Seaweed and seawater-borne plastic particles accumulate in large quantities, and composting is not an option for the same reasons we mentioned above. Instead, the application of hydrothermal carbonization is more effective to produce carbon that can be sequestered, even if it is mixed with small amounts of plastic.
+
+---
+
+Carbon-negative Christmas trees?
+Christmas trees belong to the many topics that pitch a long-standing tradition against the need for a carbon-negative economy, but there is no reason why the two things should be at loggerheads.
+Oliver Beige, Fritz Keller, and About hydrochar
+Dec 27, 2021
+The origins of the Christmas tree tradition are somewhat obscure, likely rooted in nature religions rather than Christianity. Today it’s a sizable industry, with plantation-grown firs, spruces, and pines making up the bulk of the Christmas trees on the market, plus an environmentally dubious sideline of artificial trees.
+
+On the other hand, we see public calls for afforestation and “for every click we plant a tree” image campaigns geared towards environmentally-minded customers. How can we reconcile these two perspectives?
+
+
+Photo by Ivan Bandura.
+A Christmas tree plantation is at first blush a form of short rotation forestry, except the economic purpose of most fast-growing plantations is to provide raw materials for biofuels, while Christmas trees anchor a fortnight-long semi-pagan, semi-Christian tradition, after which they are discarded.
+
+This juncture is where we can reconcile tradition with progress.
+
+Expert criticism of “every click a tree” campaigns tends to focus on the short-termism of these campaigns, but this is not really the crux of the matter. For us, Christmas trees are first and foremost captured carbon, and if we have a six-to-ten year old tree on our hands (the typical growing period for a Christmas tree) or a hundred-year old tree, we have to find a way to stabilize the captured carbon for much longer periods than the lifespan of a tree.
+
+This is where biochar, in its two forms of pyrochar and hydrochar, comes in.
+
+To get the captured carbon of above-ground plants, be it conifers, bamboos, or poplars, underground and to stabilize it there we have to carbonize it first. A controlled agricultural process like short rotation forestry might indeed be the better environment to make sure as much carbon as possible is captured.
+
+Trees, especially Christmas trees, are on the cusp between dry and wet biomass, so both of our preferred carbonization processes, pyrolysis and hydrothermal carbonization, can be applied.
+
+Using some straightforward simplifying assumptions, we calculate that we could compensate roughly 1.2 million metric tons of CO2 using pyrolysis, or 2.8 million metric tons using hydrothermal carbonization, from all the Christmas trees produced in Europe and the United States alone. (More on this in next week’s newsletter.)
+
+If we have dry wood and want to reuse the char for agricultural purposes, producing pyrochar makes more sense. Typical Christmas trees have a root depth of less than two meters, so turning any geological depression into arable land could use 90% hydrochar below a topsoil layer containing mostly pyrochar.
+
+(Illustration: Reclaimed open pit mine using hydrochar fill and a pyrochar surface layer, with new vegetation on top)
+
+---
+
+Some basic economics of char-based carbon capture
+Ultimately, every proposed carbon capture technology must pass the economic feasibility test: Can it compensate for enough carbon emissions at the lowest economic footprint? We offer a first estimate.
+Oliver Beige, Fritz Keller, and About hydrochar
+Jan 03, 2022
+When we started out looking at candidate technologies for a carbon capture ecosystem, our first criterion was that it has to be economically feasible and scalable globally, including in emerging countries.
+
+In other words, it has to be a “Model T” technology rather than a “Humvee” technology. It has to be simple, functional and easily fixable even in rough environments, and it has to simplify the logistics of harvesting, processing and sequestering biomass as much as possible.
+
+In one word, we were looking for a technology that can be deployed decentrally.
+
+Far too many of the currently proposed technologies suffer from being overengineered, with little hope that they can overcome their early-stage limitations and reach a stage where they can be decoupled from an expensive subsidy regime — something only the richest industrial countries can afford.
+
+Turning Christmas trees into carbon
+In last week’s newsletter, we teased a few numbers about a potential carbon-negative Christmas tree industry. Let’s elaborate a bit on our numbers we offered to illustrate the economic feasibility of char-based processes (pyrochar or hydrochar).
+
+Taking the European Christmas tree market, we started with 50 million trees at an average weight of 15 kg, for a total available biomass of 750000 metric tons. Assuming a conversion rate of 85% hydrothermal carbonization (HTC) and a carbon content of 50% for the resulting hydrochar, we’ll create some 638 kilotons of hydrochar, containing roughly 319 kilotons of carbon.
+
+At a stoichiometric conversion factor of 3.67, we can compensate the equivalent of 1.17 million tons of CO2. Adding some 75 million Christmas trees in the United States, we’ll manage to compensate somewhat less than 3 million tons of CO2.
+
+Comparing this to carbonization via pyrolysis, we assume a weight reduction from drying to 42.5% of the original wet wood biomass, a conversion rate of 35% from dry biomass to pyrochar, and a carbon content of 85% in the resulting pyrochar, we can compensate for roughly 470 kilotons in Europe, and 686 kilotons in the US.
+
+These are of course only rough estimates, and we foresee that both processes will play a significant role in a future carbon negative ecosystem. The more dry biomass we have available, and the more we consider agricultural reuse, the more we should consider pyrochar as it exhibits a stronger biological stability.
+
+On the other hand, conversion rates and carbon efficiency clearly favor hydrothermal carbonization over pyrolysis. This is particularly relevant if the available biomass is wet and we have no economic reason to remove the water after the process.
+
+In most cases, wet biomass is available at a much lower price than the dry biomass. This is because the latter is very often already used thermally in combustion plants and is unfortunately only carbon neutral and not carbon negative.
+
+Ultimately, as we always like to point out, hydrochar and pyrochar aren’t competitors, but complements in a comprehensive carbon capture strategy.
+
+---
+
+About phosphorus
+Hydrochar is not the only good thing we can create with hydrothermal carbonization.
+Fritz Keller, Oliver Beige, and About hydrochar
+Jan 10, 2022
+
+This newsletter will not focus on carbon for once, but on another important element: phosphorus.
+
+Without phosphorus, there would be no life on earth, no plants or animals — no humans either.
+
+
+Photo by Elia Mazzaro.
+Although this element is very widespread and occurs in all living matter, it is rarely concentrated in deposits for mining, e.g. for the production of fertilizer.
+
+Making phosphorus circular
+Since it has now been recognized that the resources of phosphorus are quite limited, we see increasing efforts, by the European Union among others, to recycle phosphorus and to start a circular economy.
+
+Which material flows could be used for this? By far the most important raw material for the recovery of phosphorus is sewage sludge from sewage treatment plants. This is where all phosphorus-containing substances come through that we release again through our metabolic activities (vulgo feces).
+
+In Germany alone, some 2.0–2.4 million metric tons of sewage sludge contain about 55,000 tons of phosphorus.
+
+By a fortunate coincidence, about 90% of the phosphorus contained in wastewater accumulates in the sewage sludge during treatment — together with other macronutrients like potassium and chemically bound nitrogen.
+
+Another benefit of using hydrothermal carbonization is that the water content of sewage sludge can be greatly reduced. Fresh sewage sludge contains about 20-25% dry matter. Transported and landfilled this sludge is expensive and energy-intensive.
+
+With HTC, it is possible to increase this to 70% dry mass. Separation is easier, transportation is cheaper, and the product is perfectly hygienic. This advantage alone makes the use of HTC technology worthwhile, because it saves about 2/3 of the landfill costs. 
+
+Phosphorus and more
+Are there other waste materials suitable for nutrient recovery? 
+
+Organic waste contains an additional 15,000 metric tons of phosphorus per year, and paper and cardboard waste 12,000 tons more. This adds up to about 82,000 tons per year that have yet to be recycled. But it is now mandatory in the EU to recycle phosphorus from waste streams, especially sewage sludge.
+
+But what does all this have to do with hydrothermal carbonization? What the mentioned waste types have in common is that we can convert them effectively into hydrochar by means of the HTC technology.
+
+But the process water used in HTC also contains considerable amounts of these nutrients. With HTC, we can also convert these waste streams into carbon, and not only contribute to carbon sequestration, but also recover the nutrients contained in the process water to produce fertilizers, and close the cycle of these nutrients.
+
+In a way, two good deeds in one — or, as the business people call it, a win-win!
+
+---
+
+The politics of carbon
+Now that carbon has become a mainstream topic, it's about time we look at the various technologies on offer and voice some strong opinions.
+Oliver Beige, Fritz Keller, and About hydrochar
+Jan 17, 2022
+
+One major improvement of the last few years over the preceding decades is that creating a carbon neutral or negative economy is no longer a niche topic. Mainstream parties have suddenly recognized that this is a topic voters care about, and are now scrambling to position themselves accordingly.
+
+Luckily we have the good news of the first governing party in Germany that expressly mentions hydrochar in their carbon platform (fanfare!). Let’s grab the opportunity to assess the technologies on offer.
+
+
+Photo by Maksym Diachenko.
+Carbon Capture & Storage (CCS)
+This is likely the technology that sucked up the most attention and public funding so far. Beyond the unsurprising stance that we’re in favor of reducing the carbon foorprint of power-stations and other emission-heavy industries, CCS falls into our bracket of overengineered solutions that we ultimately expect to fail.
+
+After a fairly long publicly funded runway, it seems to be stuck in the trough of disappointment and the recognition seems to set in that it simply doesn’t scale. And: who wants to live in the neighbourhood of a well in which huge amounts of CO2 have been stored and potentially release this suffocating gas again?  
+
+Direct Air Capture (DAC)
+Orca, the direct air capture installation that recently went operational in Iceland, has received a lot of media attention and follow-up funding. As we mentioned before, we’re not happy about that. Of all the proposed solutions, it’s the one with the most energy-sucking and geographically limited technology. But it’s got some prominent backers, so we will see it around a bit longer.
+
+Carbon Capture & Use (CCU)
+Captured carbon in any form can be stored underground or can be put to a new economic use. This is true for all the technologies we look at, and the two options differ in that they potentially enable a carbon negative or a carbon neutral economy. Both better than what we have now, but clearly negative is better than neutral in this case, so there should be a mix.
+
+If reaching an optimal mix between the two alternatives is possible is still an open question. But one thing is certain: we are too slow in decarbonising right now, so it is inevitable that we will have to be carbon negative for a while after carbon neutrality is accomplished in order to reach the 1.5 degree goal in the long term.
+
+Pyrolysis
+Simply put, as we mentioned before, we’re fans. Pyrolysis, the process that produces biochar (or pyrochar) is a technology that directly captures carbon and either stores it underground in an economically and ecologically useful way, or reuses it usefully as high end char. It has a number of limitations such as the requirement of dry biomass or the low conversion factor, which is why we don’t think of it as a standalone solution.
+
+Which is also a major reason why we advocate for…
+
+Hydrothermal carbonization (HTC)
+HTC, the process that creates hydrochar, is a perfect complement to pyrolytic carbonization, but for some strange reason hasn’t gotten quite the same amount of attention outside research. Especially since it uses lower-value biomass as input and creates hydrochar, a type of artificial lignite, as output.
+
+HTC is a simple technology that can be deployed decentrally, near the biomass source, including in emerging countries. Hydrochar has very promising economic and technical properties and, if deposited in the right way, can form a long-term carbon sink, as all natural carbon deposits have done for eons. And did we mention that HTC formation is exothermic?
+
+Reforestation
+We are, of course, fans of growing trees, even if we’re not big fans of the glossy “for every click a tree” clickbait. Forests are, as a rule of thumb, carbon neutral over a longer periods of time. But only if wood and plant biomass is transformed into biochar (pyrochar or hydrochar), carbon negativity can be obtained.
+
+As mentioned before, peatland has far more attractive ecological properties as a stable carbon sink than forests, and if you ever visited one, they’re actually pretty cool nature protection and recreation areas. So more forests, yes, but more importantly, more moors!
+
+And let’s keep them rich on water and poor on fertilizers…
+
+---
+
+Carbon markets and integrity
+Markets for carbon certificates sell a promise of a more sustainable future. But how they plan to keep that promise is a tricky question. We dive into it.
+Oliver Beige and About hydrochar
+Jan 24, 2022
+If you want to think about how carbon markets work, start by wondering what you buy when you buy a carbon certificate.
+
+
+Photo by Geoff Greenwood.
+At one point in the past someone took an action — planted a tree, pumped CO2 deep underground — that promises to sequester carbon for a long time. A carbon market, like markets usually do, allows this person or company, the seller, to trade away the future benefits of that action to a buyer in return for a payment.
+
+Let’s hope that the payment part is straightforward — no problems with credit cards, etc. — and focus on the future benefit that gets transferred in the form of a certificate.
+
+I might, by compensating the seller for the effort, get personal satisfaction out of the good feeling that I helped balance the global carbon household and took a tiny step closer to a 2-degree or a 1.5-degree goal.
+
+Or I might buy the carbon certificate in order to offset some other (polluting) action I want to take, voluntarily or because it is required by law.
+
+In either case, my motivation to buy the carbon certificate hinges on my trust that the action will cause the promised consequences. This is where it gets tricky.
+
+If all we know about the certificate is that it sells some vaguely defined action with some warm-and-fuzzy consequences (“for every click a tree”), chances are the market for these certificates will quickly be overrun by low-quality offers. There is no clear definition for what planting a tree means, so it could be as simple as kicking over a sack of acorns, or worse, growing a plantation in lieu of old-growth forests.
+
+Another, very simple and very common problem is that a single action is being sold multiple times on multiple markets. It’s not hard to forecast that such a market will contribute little to any climate goals, and (hopefully) collapse once everyone understands that.
+
+Information asymmetry and how to overcome it
+This phenomenon was subject of a famous economics paper, “The market for lemons: quality uncertainty and the market mechanism” which ultimately brought its author, UC Berkeley’s George Akerlof, the Nobel Prize. Luckily, two economists joined Akerlof in the economics Nobel cohort of 2001 who offered partial solutions to this information asymmetry problem.
+
+Stanford’s Michael Spence offered “signaling” and Columbia’s Joe Stiglitz offered “screening” as solutions to George Akerlof’s quality control problem. Simplified they are two sides of a coin, and they are used all over the place for quality control across markets, for instance in a job market.
+
+As we mentioned in a recent newsletter, a carbon capture and sequestration process can easily have five or more steps, which themselves can be comprised of substeps with handovers between participants.
+
+The hydrochar carbon framework.
+1. Inputs -> 2. Processes -> 3. Outputs -> 4. Applications -> 5. End Products, all from low to high quality.
+
+A vintner is trying to sequester grape residue. The local wine cooperative is collecting all the residue from local vintners and contracts with a chemical plant to turn the residue into hydrochar. The plant contracts with a shipping company to transport the hydrochar to a local storage site, for instance a discontinued mining pit repurposed to collect and store hydrochar and pyrochar. The pit owner can then sell the certificate for the confirmed storage on the carbon market.
+
+It shouldn’t be hard to see that this can become very convoluted and confusing very quickly, especially with current plans to create long-distance carbon networks connected by controversial pipelines. Once things become confusing, the risk of fraud explodes. (Which is one reason why we support a simple, decentralized technology that can be deployed locally.)
+
+Simplified, signaling means the seller is offering the most thorough documentation of all the ingredients, intermediate products, and process up to now. Screening means the buyer is using this documentation to choose the most attractive option among all certificates on effort.
+
+The result is a shared audit trail.
+
+This might not be a perfect system, no supply chain ever is, but we are at the point where we can do most of the monitoring, recording, and reporting digitally, for instance via IoT networks. We are in the lucky situation where we can build such a system from scratch.
+
+And we have the additional benefit of creating shared audit trails that can be analyzed to find the optimal carbonization processes for the wide variety of exising biomass.
+
+---
+
+Moving from thinking to acting about carbon
+To bring an idea into the world, it takes a dream, a secret, and a spreadsheet. Our secret is hydrochar. Our dream is to make it the base layer of a global carbon economy.
+Fritz Keller, Oliver Beige, and About hydrochar
+Jan 31, 2022
+
+“Nothing is more powerful than an idea at the right time.” — Victor Hugo
+In our newsletters so far, we tried to make the case for the potential that hydrochar offers to protect the climate in a simple, decentralized, economically feasible way.
+
+Practical experience, technical solutions, and a wealth of scientific research already exist for many of the building blocks we laid out. However, many of them still exist in hiding. And in our opinion, that is definitely not where they should be.
+
+In order to promote and support them, as well as to implement them in practice, it is necessary to create greater publicity, scientific support and political awareness so that hydrothermal carbonization can realize its full potential.
+
+For the German-speaking area, a group of interested citizens from various scientific areas including economics, technology, law, and management have now joined forces to make this happen. And in the good old German tradition, start by incorporating an association.
+
+We can now proudly announce the foundation of act4carbon e.V.!
+
+As founding members of act4carbon, our shared background is a long engagement with the many aspects of climate protection, including its often meandering history.
+
+We are keenly aware that too little is being done, so we used the impetus to get involved personally and move away from the often politicized public debate and close in on making the practical solution we mapped out in the last months reality.
+
+For many of us, it provides an opportunity to offer our energy, imagination, commitment, realism and expertise, and transform them into the first practical implementations. For humans, animals and nature. To start today, so that there is a future worth living.
+
+In its founding manifesto, act4carbon has set itself the objective of evaluating and promoting technologies and make them accessible to the general public, the scientific community, and the political class in support of climate goals, and to enable the safe and permanent sequestration of carbon.
+
+We see it as the first building block, the civic-minded seed of an emerging ecosystem.
+
+Reflection, development, advancement, and promotion
+The association is now a recognized non-profit organization. Its stated purpose is:
+
+the promotion of environmental protection, including climate protection, as well as the promotion of science and research. In particular, the purpose of the association is to protect humans and the environment from the adverse effects of climate change caused by increased CO2 emissions and to promote (elementary) carbon capture and storage.
+
+Our means to achieve this purpose include:
+
+Activities of networking scientific and practical expertise in the context of carbon sequestration.
+
+Reflection, development, advancement, and promotion of effective measures and facilities for the long-term sequestration of carbon dioxide in the form of carbon.
+
+Public awareness, promotion of public discourse in the spirit of the association's purpose.
+
+But this is only a small part of what we plan to achieve.
+
+The first working groups within act4carbon are already up and running.
+
+The first one deals with the practical, technical process steps necessary for the production of hydrochar and the additional possibilities that result from it, including phosphorus recovery and many others.
+
+A second working group is dedicated to the evaluation of carbon qualities and quantities for subsequent sequestration and the practical possibilities of sequestration.
+
+And yet another group is concerned with the definition of a credible certification process of negative emissions that can be derived from these activities.
+
+The initial focus is on the hydrothermal carbonization of biologically generated residues (carbon-rich biomass) in order to remove carbon from the atmosphere for a long time, or to create transitional substitutes for fossil fuels.
+
+However, we are not limiting ourselves to this. If new or more suitable approaches to achieving these goals are found along the way — in the sense of serendipity — then these can also be integrated.
+
+The act4carbon association is set up more broadly, so that everything that serves the goals of climate protection can be part of the association's work, including the adjacent solid carbon processes pyrolysis, torrefaction, and leaching.
+
+We plan to entice important contacts to join the association, both individuals and organizations. To this end, we already established new contacts in industry, academia, and politics. The first feedback was already more than positive — the first initiatives have been initiated on the spot.
+
+We feel like we have thrown the pebble into the water; the first ripples are forming!
+
+To bring an idea into the world, it takes a dream, a secret, and a spreadsheet. Our secret is our expertise in hydrochar and hydrothermal carbonization. Our dream is to make it the base layer of a global carbon economy. The “spreadsheet” is the list of things we need to tackle to get this started, and the list of people, companies, organizations, and governments we need to convince of our case.
+
+If you feel you want to join us in this endeavor, please get in touch with us!
+
+---
+
+Hydrochar: the value cycle
+We talked about the various aspects of a sustainable hydrochar carbon economy. But how do the individual pieces fit together?
+Fritz Keller and About hydrochar
+Feb 07, 2022
+
+In the previous newsletters we have offered various entry points into hydrothermal carbonization (HTC), the process that produces hydrochar. Today, we offer you the entire process in the form of a value cycle to show how the various inputs and outputs of the process fit together.
+
+Everything in this process can be realized in a carbon neutral to carbon negative way – the atmosphere will benefit from reduction of carbon dioxide or keeping it constant. And the process has a great potential as the bio-based residues are readily available in billions of tons and they are free of charge or it is paid for their removal.
+
+The hydrochar value cycle.
+Sun and Cloud -> Photosynthesis -> Biobased Materials -> Biobased Residual Matter -> Fermenter (Biogas or Sewage Plant) -> Biogas -> Power Plant -> Electricity
+Fermenter (Biogas or Sewage Plant) -> Sewage Fermentation Residues -> HTC Plant -> HTC Coal (Emission Certificates, Fuel, Soil Improvement)
+HTC Plant -> Waste Heat (100°C)
+Power Plant -> Waste Heat (200°C) -> HTC Plant
+HTC Plant -> Nutrients/Fertilizer (N, P, K, Mg) -> Sun and Cloud
+Biobased Materials -> Food -> Sun and Cloud
+
+
+Let's start at the top left of the diagram.
+
+Biomass is produced by photosynthesis in green plants. It does not matter whether these plants use photosynthesis on land or in the sea. In the process, biomass is built up from CO2 from the atmosphere — the gas we want to remove from there — water and sunlight.
+
+This biomass consists of carbohydrates, lignin and related substances. The plants also need some minerals, such as nitrogen, phosphorus, potassium, magnesium and trace elements in bioavailable form.
+
+Output biomass and intermediate products
+This biomass can be used directly, as in the case of wood. This is the direct use of bio-based materials, for example as building materials.
+
+A share is taken from the biomass flow as food, e.g. for animals or humans. These will build up their own biomass from it. What is left over plus the remains of humans and animals goes back into the material flow. This is what we call bio-based residues.
+
+Biogas can be produced from these in fermenters with the help of suitable bacteria, or biogas can also be produced in a sewage treatment plant from wastewater that also contains these bio-based residues. This is converted into electricity and waste heat of approx. 200–400°C in combined heat and power plants.
+
+In both biogas production processes, a certain amount of sewage sludge or fermentation residue remains and this is now transferred to an HTC plant.
+
+Together with the waste heat from the biogas power plant, HTC coal is now produced in the HTC plant from the fermentation residues and sewage sludge and the waste heat. In addition, waste heat is produced that can be used further. And a process water that contains minerals and some organic material.
+
+Nutrients are then precipitated from the process water, and the rest of the water is returned to the fermenter so that further biogas can be produced there. The nutrients recovered from the HTC process water, such as nitrogen, phosphorus, potassium and magnesium, can now be applied to the fields as fertilizer and the nutrient cycle is closed.
+
+The recovered HTC carbon can now be used further, for example as fuel, to generate emission certificates after safe sequestration or for soil improvement.
+
+When seen from above, we have a process that builds up biomass from CO2 in the air and sunlight, which is split into carbon via the HTC process and thus removes CO2 from the atmosphere. Here we have an open process — which is desirable here, because we want to remove CO2 and sequester carbon. The second parallel process concerns nutrients. This process is completing the cycle of nutrients and allows the plants to grow quickly and healthily.
+
+How to create value from hydrothermal carbonization
+In this whole process, there are now some opportunities to generate revenue:
+
+Production of bio-based materials
+
+Production of food
+
+Biogas and electricity that can be generated from the biogas produced
+
+Waste heat for housing estates and factories
+
+Recovery of nutrients that can also be used to produce fertilizers
+
+Last but not least, HTC coal: direct material uses are feasible here, e.g. as an energy source or for soil improvement, but also for generating emission certificates to compensate for CO2 emissions or to sequester carbon dioxide from the atmosphere.
+
+---
+
+Hydrochar: benefitting from innovation
+No carbon capture ecosystem will be sustainable if it doesn't create opportunities to profit for the ecosystem participants. We walk you through these opportunities in the hydrochar value cycle.
+Fritz Keller, Oliver Beige, and About hydrochar
+Feb 14, 2022
+
+One of the most inexorable problems in the carbon capture word is that most proposals try to establish and scale processes that promise to be good for us all, but are not good for the process operators in the sense that without a tax-and-subsidy scheme they will never become profitable. They’re technology theater.
+
+A major reason why we focus on hydrochar and hydrothermal carbonization is that it promises to create an ecosystem where these two goals, economic feasibility and ecological benefit, can be aligned already in the short run.
+
+As we pointed out in last week’s newsletter, a number of opportunities to profit from participating in the ecosystem exist, and they exist independent of scale. Small vintner’s cooperatives or producers in emerging countries can participate and profit from the value cycle just as much as major plants. Decentralization is baked into the system.
+
+And did we mention the process is exothermic?
+
+
+Photo by Emjeii Beattie.
+Food and feed
+Food for humans and animals is produced from the plants and sold to farmers and consumers. These extract nutrients to build up their own biomass. After passing through humans and animals (vulgo: digestion), only the nutrients are extracted and residues are returned to the material flow of bio-based materials. Even animals eaten by humans are only a small pivot in this biomass cycle.
+
+Disposing of the biological residues from these small loops usually also involves costs: Wastewater and slurry and manure are valuable because they still contain many nutrients, but they incur costs in disposal.
+
+Biogas
+Biogas and sewage gas already contribute about 300 petajoules to total energy production in Germany. In the future, this contribution should increase in order to replace natural gas or to generate rapidly available electricity from biogas (operating reserve). This operating reserve share of electricity generation is absolutely necessary to stabilize the fluctuating solar and wind power generation.
+
+Actually, not much natural gas should be used for this, since climate neutrality cannot be achieved with natural gas. The EU taxonomy of natural gas is only due to the shortage here, but not with regard to CO2 neutrality. Operating reserve energy is the most expensive energy to sell on the market.
+
+Hydrochar
+Many profitable processes are possible here. Hydrochar in dried form can be used as a fuel for cement production and in municipal power generation. Of course, it is not CO2 negative but only CO2 neutral. Hydrochar can be used as an absorbent for waste water to filter heavy metals, medicines and similar pollutants out of the water.
+
+This is particularly important as the limits for these substances are constantly being reduced and usable processes have to be developed. hydrochar can make an important monetary contribution here.
+
+Waste heat
+Waste heat from the HTC process is a valuable resource for heating buildings, municipal enterprises, factories and private homes. A not insignificant part of our total energy consumption and thus of our CO2 footprint is due to the burning of fossil fuels for mere heat generation. The waste heat from the processes would be available cheaply at a usable temperature level and should be used urgently to save fossil fuels.
+
+Fertilizers
+We will see a shortage in the supply of phosphates in the next few years as phosphorus reserves are almost exhausted. It is therefore imperative to recover phosphates and the HTC process offers a good way to do this efficiently. The same applies to chemically bound nitrogen (ammonium and nitrates), which has become very expensive due to the increase in energy costs and will lead to a massive increase in food costs in the coming years.
+
+When we started out thinking about contributing to the range of existing carbon capture technologies, we decidedly focused on technologies that make sense both ecologically and economically. That can be deployed decentrally, that are already mature enough to get started right away, and that promise a profit to its participants already in the short run.
+
+This is the reason why we zoomed in on hydrochar.
+
+---
+
+A bad time to play with fire
+Tinkering with war is never a particularly good idea, but tinkering with war at this juncture might be the worst idea of all.
+Fritz Keller and About hydrochar
+Feb 21, 2022
+
+It could have been a good week.
+Scientists from the Science Platform on Climate Protection in Germany present their first annual report. In this report, they urge politicians to develop a strategy for negative emissions, among other things, in order to be able to compensate for remaining emissions or those that are difficult to reduce.
+
+“To this end, the German government should very promptly promote research and development of a portfolio of CO2 removal technologies and practices that is as broad and diverse as possible,” the report states. It’s high time and the right opportunity to address this in this newsletter.
+
+The negative part of the week goes back to the possibilities of a Russian invasion of Ukraine. This is a development that humankind definitely does not need. One can only agree with the participants of the Munich Security Conference on this: The last thing the world needs in the face of an looming climate disaster is a war (in Europe or elsewhere) and new East-West conflict.
+
+António Guterres: “We are on the edge of an abyss – and moving in the wrong direction. Our world has never been more threatened. Or more divided. We face the greatest cascade of crises in our lifetimes", said the UN Secretary General after his opening speech in the conference hall of the conference hotel "Bayerischer Hof" and Mr. Johan Rockström from the Potsdam Institute for Climate Impact Research pointed out the immense damage that threatens us as human beings and the nature that sustains us if we do not take quick and effective action (to which, as already explained, hydrochar can make a major contribution).
+
+
+Photo by Gaspar Uhas.
+Do we need a war?
+No. Surely this is the stupidest thing we can do: we lose people with ideas, resources, energy and concentration on the essentials!
+
+But we need a general mobilization: of resources and financial means to realize climate protection. This can feel like being in a war, because it will require us to make sacrifices and cut our standard of living — but it will not cost lives, it will save many. And to accomplish this, among many other activities, we must convert every gram of biomass that we have no use for into hydrochar and biochar and sequester it. The CO2 must be taken out of the atmosphere!
+
+It cannot be in the interest of humankind that, according to the rules found by Charles Darwin, we are not among the fit life forms and are thus unable to survive. Part of the fitness we need to survive is not to fight against each other and continue to devastate the planet, but to struggle together in putting back the carbon in the ground – as hydro- and pyrochar!
+
+And it must be done fast!
+
+---
+
+About biogas
+Since gas supply is in the news, just a quick pointer that the on-shore creation of biogas is an important link in the hydrochar value chain.
+Oliver Beige, Fritz Keller, and About hydrochar
+Feb 28, 2022
+
+Photo by Micheile.
+Consider the lowly chicory root. While chicory is a popular delicacy cherished for its bitter taste, its root has seen better times when it was still the to go-to produce used for creating ersatz coffee. Nowadays it’s mostly agricultural waste.
+
+Not the kind ingredient to normally play a major role in geopolitics. But tides have turned quickly, not only since we started discussing the logic of global supply chains in general, but especially now that we’re questioning the logic of importing gas in particular.
+
+Turns out the chicory root might provide a small puzzle piece to the solution. Researchers from the universities in Stuttgart-Hohenheim and Karlsruhe subjected the lowly root to a three step-process of sugar extraction, hydrothermal carbonization, and anaerobic digestion, increasing the carbon yield up to 96% vs 40% for only the anaerobic digestion step.
+
+Yields of the process steps in the three-step cascading setup, via Stökle et al (2021).
+Chicory (1000 g, 70.4 gC) + Water (10000 g, 0 gC) -> Sugar Extraction -> Extract (9300 g, 27.2 gC)
+Sugar Extraction -> Residue (1170 g, 44.1 gC)
+Residue -> HTC -> Char (70.3 g, 38.1 gC)
+Residue -> Anaerobic Digestion -> CH₄ (5.4 g, 4.1 gC)
+HTC -> Process Water (940.9 g, 8.5 gC)
+
+Normally we would mostly be interested in the hydrothermal carbonization step, but the public discussion about finding alternative sources of gas gives us the opportunity to point out that yes, there is a source, often enough it’s in our native soil, and we currently underuse it. It just needs to be extracted, and adding a HTC process step to the mix just might make it economically feasible.
+
+The researchers in Hohenheim and Karlsruhe are not the only ones to combine biogas creation and hydrothermal carbonization. Other researchers have successfully combined the two processes using algae, barley, wheat straw, tofu, orange pomace, cellulose, swine and cow dung, or the lowly sewage sludge.
+
+Using wet biomass for biogas production already happens to a limited extent. Adding a HTC step can significantly increase carbon efficiency and in turn economic feasibility, and it also produces hydrochar, the many beneficial uses of which are the focus of this newsletter.
+
+This somewhat sophisticated reaction path could be extended by another stage: the thermal decomposition of biogas (methane) into hydrogen and carbon, another research topic at Karlsruhe. This decomposition of biogas yields green hydrogen and carbon, which could be used as activated carbon and/or for sequestration.
+
+In this multi-stage process, we would ultimately only obtain the hydrogen and waste heat. The involved carbon would be completely sequestrable — in short, we can convert biological waste into energy (hydrogen and heat) and carbon that we can put away.
+
+---
+
+Turning flowers into charcoal
+It might be counterintuitive, but turning water flowers into hydrochar might be one of the most beneficial uses of hydrothermal carbonization. And one of the simplest.
+Oliver Beige, Fritz Keller, and About hydrochar
+Mar 07, 2022
+We realize that putting waste biomass into an industrial pressure cooker and heating it until it turns into some brown coal-like mass is not the sexiest of topics, but today we’re upping the ante and using some really sexy biomass as input: hyacinth, lotus, and waterlily.
+
+
+Photo by Joshua J. Cotten.
+As attractive as they might seem to the casual observer or the infatuated lover, many water flowers belong to an invasive species and can turn into quite a pest for anyone whose subsistence depends on having an uncovered expanse of water.
+
+Water hyacinths now cover over ten thousand hectares of Lake Victoria in East Africa, endangering the livelihoods of millions along its shores in Kenya, Tanzania, and Uganda. Similar problems arise in many other countries where invasive species have become a major economical and ecological problem.
+
+This has opened an entrepreneurial opportunity to harvest the hyacinths (no worries about fresh supplies, they grow like gangbusters) and turn them into biofuel to replace the ubiquitous firewood, solving two problems at a time.
+
+But we can add one step and solve a whole range of problems in addition to these two.
+
+The cleansing power of water hyacinths, in two steps
+One of the attractive features of water hyacinths is that it cleans the water, and so does char. We can combine the two and create an extremely simple, widely applicable two-step sewage plant.
+
+The first stage is the hyacinth basin and, if necessary, a reed basin. The second step is the hydrochar basin. Combined they might not quite reach the quality of hi-tech sewage plants in industrial countries, but they do a lot of work in regions where clean water is hard to come by, they do it with a ubiquitous waste resource, and they do it in a low-tech setup suitable for emerging economies.
+
+All that is needed is an industrial pressure cooker: an autoclave for hydrothermal carbonization, solar heat collected with a simple vacuum solar collector, and loads of water hyacinths. These can come from lakes or from the first basins. The hyacinths extract nutrients from the wastewater. These nutrients are then concentrated in the HTC process water and can later be used for fertilization.
+
+The water hyacinths are now converted to hydrochar via hydrothermal carbonization. The hydrochar can be separated and serves as an absorbent for pollutants in the water pre-cleaned by the water hyacinths.
+
+When the hydrochar is saturated with pollutants, it can still be dried in the sun and used as fuel. Or it could be landfilled, sequestering carbon. This could be sold via certificates to companies in industrialized countries to offset their emissions. A potential new export commodity for countries that have to import most of it, and a way out of debt?
+
+The nice thing is that the nutrients collected by the water hyacinths are available again in the process water after hydrothermal carbonization.
+
+For this purpose, it is necessary to break down the organic residues in the process water — for example by aeration — and then you get a solution containing nitrate/ammonium, phosphate, potassium. These solutions can then be used as liquid fertilizer and replace expensive imported fertilizers.
+
+Another contribution to independence — and not to ignore: up to now, the water hyacinths have often only been removed from the water and deposited at the lakeshore. This is where they are left to rot. The nutrients are released and return to the lake (and the carbon released back into the air as CO2). The lake becomes eutrophic again, which leads to problems with more water hyacinths and algae that form further biomass in the lake with the released nutrients.
+
+So adding this one process step improves lake water quality and lake biodiversity in parallel. And it creates a stable form of carbon which we can put to all good uses.
+
+---
+
+As feasible as a cement-filled airframe
+When scouting for carbon capture proposals, look for simplicity, scalability, versatility. But stay away from vanity projects created for news cycles.
+Fritz Keller, Oliver Beige, and About hydrochar
+Mar 14, 2022
+
+When we started looking for feasible technologies for a sustainable carbon economy, we started by defining our requirements.
+
+It has to be low-tech and scalable enough to be deployable anywhere, even in small-batch processes in non-industrial countries.
+
+It should be at least energy-neutral, or even better, energy-producing.
+
+It has to offer an economic opportunity even if we don't have negative carbon credits.
+
+And most of all, it has to take unwanted inputs and turn them into wanted outputs, to create the economic incentives for many participants to want to join in.
+
+With these goals in mind we quickly zoomed in on solid carbon and carbon sludge technologies: pyrolysis, torrefaction, leaching — hydrochar first and foremost among them.
+
+
+Photo by Leong Yee Foon.
+Sadly, there are still too many technologies that sound good in press releases, but fail some or all of these criteria. “Something with carbon and climate” is the new “something with startups and innovation”. Too many poorly thought-out technologies competing for news cycles. Case in point: the cement-to-aviation fuel hype cycle.
+
+Of course it sounds great on paper. Take the CO2 that is produced during cement production and turn it into aviation fuel with a little hydrogen from electrolysis. The fuel is now renewable and replaces fossil fuel in this way, making flying environmentally friendly. Certain to get lots of social media engagement and lifestyle blog writeups.
+
+Sadly also too good to be true.
+
+The catch?
+We don't have the hydrogen in the quantities needed to convert this low-energy substance CO2 into jet fuel.
+
+Then we'd have to extract the CO2 from the exhaust gases — a very complex process —, or use pure oxygen in advance (oxy-fuel combustion), to get the purest possible CO2 together with the carbon burning in the cement kiln. Producing this pure oxygen is also quite energy-intensive and makes the whole process infeasible. To top it all off, you have to invest heavily in air splitting plants, electrolysis plants and wind turbines to make the whole process viable.
+
+Any alternatives?
+Hydrothermal carbonization offers two alternative processes.
+
+If you use hydrochar — biomass turned into brown coal-like carbon via hydrothermal carbonization — as fuel for the cement plant, then you can already work almost carbon neutral. Some residual CO2 from the limestone remains, which has to be compensated. But the main part of the CO2 produced by hydrothermal carbonization to make the cement clinker is already climate-neutral.
+
+And now for jet fuel.
+
+Producing jet fuel from CO2 is extremely inefficient. Just burn the hydrogen directly and save on the fuel production plants. (See also our newsletter on the hydrogen economy.) It is smarter to use hydrothermal carbonization here as well.
+
+A short, very hot hydrothermal reaction can turn biomass into oil with good yields. This oil can be converted into biofuel via hydrogenation with renewable hydrogen. The fuel can be distilled, and then be used like diesel or jet fuel.
+
+This skips the cumbersome and energy-intensive conversion of CO2 into more energetically valuable feedstock, which can be converted into this oil with hydrothermal carbonization. Because nature does that for us, and has done so for eons. Simply with sunlight via photosynthesis.
+
+And best of all, we can also take waste biomass that's hard to discard otherwise . The hydrogen can be produced either from splitting biogas, from hydrochar and water or by electrolysis. Since the starting material, the oil is not too low in energy like CO2, however, you need much less valuable hydrogen.
+
+Much simpler and more energy-efficient.
+
+Please stop trying to produce energetically valuable substances from CO2. The only way to do this via an inverted methanol fuel cell. Using CO2 from cement plants and hydrogen to produce jet fuel is pointless.
+
+Better use the hydrogen as fuel; stop toying with CO2 based processes, and start thinking about solid carbon and carbon sludge.
+
+---
+
+The Internet of Carbon
+Carbon capture doesn't just require a technology, it requires an ecosystem that makes sure useful technologies are favored over carbon theater.
+Oliver Beige and About hydrochar
+Mar 21, 2022
+
+The purpose of this newsletter, as most faithful readers know by now, is to promote a simple technology that opens a dizzying array of possibilities to create a carbon-neutral or carbon-negative economy. The technology is called hydrothermal carbonization, and the product that creates these opportunities is called hydrochar.
+
+The dizzying array of possibilities should of course be seen as a major advantage, at least from our point of view. It allows the design and deployment of comparatively simple carbon capture processes without much demand on infrastructure, as our water hyacinth-based sewage plants example was supposed to demonstrate.
+
+On the other, more technologically advanced end of the spectrum we envision scalable, machine-learning optimized continuous operations that find the best process and the best end use for each incoming biomass delivery.
+
+
+Photo by Jamison McAndie.
+Variety is good, but it can also be a drawback, as complexity can easily lead to the “tyranny of choice”. Too many available options that need to be assessed and evaluated, each with its own technology stack that needs to be investigated in order to separate plausible opportunity from hype, can lead to decision paralysis.
+
+The immediate response to this decision paralysis is sadly a proliferation of carbon projects that look good on paper and create engagement in the attention economy, or, as we like to call them: “every click a tree” projects.
+
+We’ve already introduced a few of the more egregious examples and their obvious shortcomings. This gives us a good opportunity to sketch out an approach to move beyond “carbon theater” and invest in feasible technologies. We are clearly biased in favor of solid carbon solutions, as the title of the newsletter suggests, but ultimately we are happy to support any approach that puts substance over clicks.
+
+How we can get there from here
+Thinking about workable carbon economies should proceed in two steps. The first step should be thinking about evaluation criteria. The second step should be finding ways to implement and monitor these criteria. Here are our current frontrunners.
+
+Efficiency. This simply means getting the most output from the least inputs. It’s a criterion popularly violated by blatantly overengineered approaches which tend to be energy-sucks with little to show for.
+
+Flexibility. This means being able to take a range of undesirable inputs, like carbon-rich waste biomass, and turning it into a range of desirable outputs, for carbon-neutral productive re-use or for carbon-negative reversible or irreversible storage, to make the process economically attractive to all participants. Certificates can shift the end use from repurposing to terminal storage, but flexible processes should not depend on certificates.
+
+Decentralizability, or, if this is too much of a mouthful: Localizability. All steps of the process should be conducted in close proximity to both source and storage locations, should be able to be run in small, ideally mobile process units, in all kinds of economic, geographic, and technological environments, and be controlled by the process participants. Carbon economies should not be a luxury item for well-off countries.
+
+Auditability. All steps of the process, and this includes both process steps undertaken by individual participants and handovers between participants, should be auditable by everyone in the process chain, by authorities, and by the general public, with no individual participant having sole control over the audit.
+
+Rigorously applying these elimination criteria should remove quite a few currently very popular overengineered proposals, and also shift the focus from “good” proposals like reforestation to ecologically “better” proposals like remoorestation.
+
+Building the Internet of Carbon
+Let's use “Internet of Carbon” as a metaphor for this ecosystem — in part because the original internet was designed to be decentralized, in part because it alludes to the Internet of Things, the emerging connected sensor network we will need to enable tight and continuous, low-cost technological monitoring of all process steps.
+
+Ultimately, the competition for best carbon technology has to center on integrity rather than engagement, or it will end as a “lemons market”. Integrity can only be achieved by establishing high standards of transparency, so that participants compete on their fully disclosed audit trail, and by mutual control.
+
+Handing the monitoring role over to a single central entity will offer opportunities to game the system to both the central monitor and all other participants. This is also true for a publicly sponsored, certificate-based carbon economy funded by a Pigovian tax.
+
+As we have discussed in our previous newsletters, we believe hydrochar and its peer technologies offer all these advantages over popular but overengineered CO2 technologies. But ultimately all technologies that can transparently demonstrate their utility should prevail in a quality competition over vanity projects.
+
+---
+
+About hydrochar: a recap
+Twenty-five-plus-one newsletters in, it's time to take a look back and add a bit of structure to our writings so far.
+Oliver Beige, Fritz Keller, and About hydrochar
+Mar 28, 2022
+
+About hydrochar is switching to a biweekly schedule so we can launch the German newsletter for the act4carbon initiative we started recently, with the goal of synchronizing the English and German editions.
+
+This is a good opportunity to recap and summarize our previous editions, twenty-five so far plus an introduction on what “About hydrochar” is all about, split into the technology, the economics, and the politics of carbon.
+
+
+Photo by Alex Siale.
+We started out with a very brief primer on what hydrochar and hydrothermal carbonization are about, and why we like them so much.
+
+Resources, processes, and uses
+One of the first, still most important questions we asked (and answered) was why tackle carbon rather than carbon dioxide? One big reason is the dizzying array of things we can do with hydrochar, like turning flowers into charcoal or carbon-negative Christmas trees.
+
+We looked at the spectrum of possibilities that takes us from biomass to hydrochar and beyond.
+
+We talked about inputs, like what to do with plastic waste, the whole cycle in from biomass to hydrochar and beyond. We talked about a variety of outputs like about phosphorus, about hydrogen, and about biogas. And we talked about end uses like remoorestation: recreating peatlands with hydrochar.
+
+Another question we asked (and answered) was about biochar, hydrochar, or both?
+
+The economics of carbon
+Showing that hydrochar is an attractive ecological proposition is only the starting point. A key question we had to ask (and answer) was Is hydrochar economically feasible? For this, we drew up the hydrochar value cycle and showed how stakeholders can benefit from innovation in a future Internet of Carbon.
+
+We used the Christmas tree example to calculate some basic economics of char-based carbon capture, how carbon markets account for thick air and how we can establish markets to safeguard carbon integrity.
+
+The politics of carbon
+Inevitably, beyond the ecology and economics, we also had to address the politics of carbon to cleanly separate climate action from actionism, and cognitive dissonance lest we end up with vanity projects that are as feasible as a cement-filled airframe.
+
+The COP 26 conference got us to think about how to go from Glasgow to Delhi to Sharm El-Sheikh, and the impending war about what a bad time it is to play with fire.
+
+And finally, we announced our own plans to move from thinking to acting about carbon.
+
+The German newsletter will pick up and expand on many of those topics, and while we reduce the frequency of the English newsletter, we still look forward to capturing the exciting new developments on the hydrochar front, and our own attempts to navigate and promote them.
+
+Our issues so far
+0 About hydrochar
+1 Why tackle carbon rather than carbon dioxide?
+2 Biochar, hydrochar, or both?
+3 The things we can do with hydrochar
+4 From biomass to hydrochar and beyond
+5 Remoorestation: recreating peatlands with hydrochar
+6 Climate action, actionism, and cognitive dissonance
+7 Carbon markets: Accounting for thick air
+8 From Glasgow to Delhi to Sharm El-Sheikh
+9 About hydrogen
+10 Is hydrochar economically feasible?
+11 Hydrochar: the spectrum of possibilities
+12 What to do with plastic waste
+13 Carbon-negative Christmas trees?
+14 Some basic economics of char-based carbon capture
+15 About phosphorus
+16 The politics of carbon
+17 Carbon markets and integrity
+18 Moving from thinking to acting about carbon
+19 Hydrochar: the value cycle
+20 Hydrochar: benefitting from innovation
+21 A bad time to play with fire
+22 About biogas
+23 Turning flowers into charcoal
+24 As feasible as a cement-filled airframe
+25 The Internet of Carbon
+26 5 key points that speak for hydrochar
+27 Hydrochar in agriculture
+28 How to build a shared audit trail
+29 Why carbon, not carbon dioxide?
+
+---
+
+5 key points that speak for hydrochar
+Over the last half year, we've had many conversations about hydrochar. In this newsletter, we've distilled the key points that resonated with most stakeholders.
+Oliver Beige, Fritz Keller, and About hydrochar
+Apr 11, 2022
+
+Hydrochar is an appealing technology that increases in attractiveness the more time we spend on investigating its many options. But the range of possibilities can be quite dizzying, so every once in a while we should cut it down to the essentials and offer an “elevator pitch”. After our first 25 newsletters, it's a good time to do just that and point out a few succinct benefits and advantages of hydrochar.
+
+
+Photo by Chris Pagan.
+Create fast coal
+The best way to tackle our global carbon problem is to reverse the carbon emissions cycle. Hydrochar is literally “fast coal”. It is the result of an accelerated coal creation process via hydrothermal carbonization — creating coal-like substances in a matter of hours rather than hundreds of thousands of years. Plus it's significantly cleaner than real coal — no heavy metals. And keep in mind: solid carbon is the most stable carbon compound in nature: it can endure millions of years if stored safely.
+
+Upcycle waste biomass
+The input for hydrothermal carbonization is mostly unattractive solid and wet waste biomass: agricultural residues, invasive plant species, sewage sludge, fermentation residues, municipal grass cuttings, foliage. The output is usable char with many attractive properties for use as fuel, for storage and sequestration.
+
+Some ten percent of the initial biomass will be turned into hydrochar, capturing energy at about five megawatt per metric ton. All the important (and valuable) nutrients of the biomass like phosphorus, nitrogen, potassium or magnesium are contained in the process water and can be restored into the nutrient cycle. Waste to value.
+
+Build decentralized ecosystems
+Much of what passes for carbon capture technology in the public discussion is technologically overengineered, requires massive capital expenditures and running costs for energy, and only works in ideal conditions.
+
+Hydrochar production is the VW Beetle of carbon technologies. It's simple, sturdy, proven for over 100 years, can be installed in simple, mobile units, and can be deployed almost anywhere, including in adverse climates and emerging economies with low-tech infrastructures.
+
+Use exothermic technologies
+For some reason, the public opinion has gravitated towards the notion that in order to halt the carbon cycle, we have to suck CO2 out of the air. We don't.
+
+Preventing carbon-rich biomass from turning into CO2 by stabilizing the carbon is ultimately much more energy-efficient, in the case of hydrothermal carbonization even exothermic — a process that produces rather than consumes energy. Let nature do the CO2 collecting step – this has been her production know-how for several billion years.
+
+Design flexible processes
+As we've discussed over the last half year, hydrochar offers a dizzying array of opportunities. That makes it hard to explain, but perfectly adaptable to many environments, requirements, and demands. If we want to build a simple sewage plant, recapture phosphorus, create biogas, restore moors, or build a full-blown certificate-based carbon capture economy, hydrochar offers simple design patterns that can be fit to the purpose.
+
+Just think of this newsletter as the pattern language for carbon economy design patterns.
+
+---
+
+Hydrochar in agriculture
+We offer 5 steps how agriculture should shift its CO2 reduction activities towards solid carbon upcycling: hydrochar, pyrolysis, torrefaction, and more.
+Oliver Beige, Fritz Keller, and About hydrochar
+Apr 25, 2022
+
+There is no way around it: agriculture is a major contributor to CO2 emissions, and with the global population expected to increase in the foreseeable future, we face the dilemma of having to feed more mouths, which, if we continue to employ the same technologies and processes as today, will inevitably increase the CO2 footprint of the industry.
+
+
+Photo by Max Saeling.
+This is especially true for animal-based agriculture, which will inevitably be a part of food production as long as barely arable lands can be used for ranching but not for plant-based farming.
+
+Case in point is Brazilian meatpacking conglomerate JBS, whose dilemma has recently made the news. According to a new study, the carbon footprint has increased by 50% over the last five years, and now exceeds that of Italy. This contrasts with the company’s goal to become carbon neutral by 2040.
+
+JBS disputes the numbers, but this newsletter is not about this inevitably politicized discussion, but about the obvious solution for agricultural carbon ecosystem.
+
+We can offer five steps how agriculture can adopt solid carbon upcycling and sequestration technologies — hydrochar and pyrolysis foremost among them — to reduce their CO2 footprint and improve their operations at the same time.
+
+1. Agriculture is a major producer of CO2
+The simple reality is that agriculture is in the business of transforming carbon, with the aid of other nutrients. One step of the transformation cycle is when the biomass agriculture produces, be it animals or plants, is left to decompose. This is the key step that makes agricultural production a major contributor to CO2 production. And this is the step where solid carbon technologies tackle, by stabilizing, upcycling, and reusing biomass, before it can decompose.
+
+2. Agriculture is a major producer of carbon-rich biomass
+Agriculture produces massive amounts of biomass: wet or dry, plant-based or animal-based. Most of it is carbon and nutrient rich.
+
+Biomass comes from many sources:
+
+Wood and forestry residues: forest residues, bark, sawmill by-products, industrial residues, waste wood
+
+Agricultural by-products: intercrops, vegetable cultivation residues, beet leaves, straw from cereals, rapeseed, maize, sunflowers, animal excrements
+
+Municipal waste: biowaste, green waste, paper and cardboard residues, kitchen and canteen waste, market waste, commercial food waste, municipal and industrial sewage sludge
+
+Residues from industrial production of food: animal feed, chemicals, pharmaceuticals, yeast, bioethanol, slaughterhouse, fish processing, fruit and vegetable processing, production of vegetable & animal oils and fats, milk processing, production of starch and starch products, production of bakery and pasta products, beverage production, sugar production, production of confectionery, production of finished products, coffee production, nut shell processing, tobacco processing, ethanol production
+
+Other residues: stalk and woody biomass from landscape conservation and communal green spaces, cemetery areas, heath areas, orchards, vineyards, bog areas, roadsides, railway lines, waterways, alluvial wood, aquatic plants.
+
+Taking Germany as an example, this currently amounts to a biomass residue potential of some 150 million metric tons (dry matter). Wood and forestry residues account for 43%, agricultural by-products for 30%, municipal waste for 12%, industrial residues for 9% and other residues for 6%.
+
+But not all of this biomass potential can be used due to technological, economic, or regulatory limitations. Our goal is to make this currently unusable biomass available for upcycling, reuse, and sequestration.
+
+In Germany, 35% of all theoretically usable biomass has not been used so far due to various restrictions, some 53 million metric tons per year. Of the remaining 100 million tons, 67 million tons are already used today, leaving 20% or 31 million tons unused each year — often because these materials cannot be directly used for combustion or recycling. For these materials, upgrading through hydrothermal carbonization or pyrolysis can make utilization possible after all.
+
+In particular wet biomass has very little economic value, as evidenced by the fact that agricultural operations often have to pay to discard it as organic waste. This is both ecologically damaging and money left in the field.
+
+3. Biochars can be used as soil ameliorants
+Biochars — hydrochar and pyrochar — can positively influence soil functions. Principally, this is caused by an increase in the water storage capacity and an improvement in the adsorption capacity for nutrients and humic substances.
+
+In agriculture on sandy sites, hydrochar and pyrochar can ensure that plants can survive dry periods with less water stress (such as in temporary dry regions) and they can contribute significantly to the storage of cationic nutrients (ammonium, potassium, magnesium and calcium ions) in the soil. Potential pollutants, especially organic pollutants, can also be bound and inactivated.
+
+The more porous hydrochar and pyrochar are (micropores, reactive surface) and the lower the existing water storage and sorption capacity of the respective soil, the greater the positive effects can be. Particularly impoverished, sandy soils benefit here and can then be better used for agriculture and thus help to bind further CO2 from the atmosphere.
+
+
+4. Carbon removal certificates offer a new income stream
+The carbon produced from the residues opens up the possibility for the owners of the raw materials (farmers, municipalities, industry and consumers) to use the carbon produced either in agriculture to improve the soil, as a CO2-neutral fuel or, in the case of long-term storage, to generate negative CO2 emissions.
+
+The latter requires a functioning system of monitoring and accounting (a project at act4carbon) in order to enable traceable CO2 compensation with these certificates.
+
+In parallel, nutrients such as nitrate, phosphate and others become available and recordable during the production of hydrochar. These nutrients become available in a relatively energy-neutral way and without further damage to nature (during production or extraction).
+
+This opens up a wide path for earnings. In the future, care will have to be taken to ensure that these nutrients are available without consuming large amounts of resources. Appropriate certificates (e.g. “nutrients from residues”) could also be used to secure and trade them.
+
+5. Improved soil enables the shift toward sustainable plant-based agriculture
+Large parts of agricultural lands are barely or only temporarily arable. Often these barely arable lands are in regions that are already economically deprived, so expensive soil ameliorants are not available. The current practice is to use these lands for ruminants, grazing animals like cattle that can digest the hardscrabble plants.
+
+But as mentioned above, cattle are major producers of greenhouse gases such as methane. So if we are interested in shifting food consumption — and agricultural productions — away from animal-based to plant-based, we have to come up with solutions not only to improve but also to stabilize soil quality using stable carbon (terra preta being a well-known example).
+
+This is a key reason why we focus on solid carbon upcycling technologies such as hydrothermal carbonization and pyrolysis. They are well-established technologically, easier to implement in hard-to-access areas, don’t require long transportation routes or pipeline construction, and immediately make use of the biomass that is created within agriculture.
+
+---
+
+
+How to build a shared audit trail
+A carbon economy can only emerge if all participants have an economic incentive to participate, and all participants have an incentive to act honestly. We describe how this can come about.
+Oliver Beige, Fritz Keller, and About hydrochar
+May 09, 2022
+
+This newsletter is technically speaking not just about hydrochar, but it is especially relevant to hydrochar. It is also relevant to other solid carbon capturing technologies like pyrolysis, and to a certain extent it is also relevant to CO2 capturing technologies, but because of the advantages of hydrochar, all the things we’re discussing here matter to hydrochar first and foremost. It’s a key ingredient to the Internet of Carbon.
+
+We are talking shared audit trails.
+
+In our previous newsletter about carbon markets, we mentioned the need for audit trails to preserve the integrity of carbon markets. But what are audit trails, and why do we need to share them?
+
+
+Photo by Maksim Shutov.
+Audit trails and carbon economies
+An audit trail is just a record of all the things that happened within a value chain. A value chain is just the many activities that have to happen in order to produce something of value from a range of inputs. Add displacement (not all things happen in the same location) and market transactions (not all things happen within the same company), and a value chain turns into a supply chain.
+
+The “something of value” in our case is the temporary or permanent storage of stabilized carbon, hydrochar or pyrochar, in a designated facility such as an abandoned open-pit mine.
+
+The range of inputs are the types of carbon-rich solid biomass we mentioned before, agricultural waste products, sewage sludge, food production waste, grass cuttings, etc.
+
+The value we intend to create is not only the value to humankind (and nature in general) by reducing carbon emissions, but also the economic value to all participants by upcycling what is initially worthless or even polluted waste biomass.
+
+A carbon-neutral or carbon-negative economy?
+An important split happens here because, as we mentioned before, hydrochar offers the option of creating a carbon-neural economy by simply upcycling and stabilizing the biomass via hydrothermal carbonization and reusing it in a meaningful fashion — indeed hydrochar was originally invented as cheap ersatz fuel — or the option of creating a carbon-negative economy by sequestering it and storing it for a set time period.
+
+If we want to go the latter route and create a carbon-negative economy, we have to compensate the owner of the storage facility for this service to humankind, since at this point the upcycled biomass has economic value. This happens via certificates.
+
+One of the key points we are trying to make is that hydrochar has the best chance to unfold its economic and ecological potential is via negative certificates. Current cap-and-trade certificates give enterprises the right to pollute, and if they pollute more or less than their capped allowance to buy or sell more rights. Negative certificates compensate actors for provably removing carbon from circulation.
+
+These certificates, especially of negative kind, provide proof that the removal happened, and also the technical details on how it happened, in the form of process delivery, and inspection protocols. This is where the audit trails come in.
+
+Ultimately, a carbon market can only survive if it moves from price competition (the cheapest way to produce a certificate) to quality competition (the most trustworthy way to produce a certificate). With transparency comes trust.
+
+Shared audit trails and polycentric governance
+A major advantage of hydrochar is that it builds on ubiquitous input materials, waste biomass, and a comparatively simple and exothermic chemical process, hydrothermal carbonization, so that it can be deployed decentrally in small units, possibly even on shipping containers, in almost all places. Storage can also happen decentrally, wherever stable biomass can be sequestered.
+
+This means many small actors can participate in the carbon economy and benefit from it.
+
+But this can only work if all actors, big and small companies, governments, households, banks, insurances, can be compelled to act honestly. This can only happen if their activities are monitored and recorded properly. In the industrial context we’re discussing here, most of this monitoring of processes, movements, and storages will happen automatically, via IoT sensors and devices.
+
+It is equally important to assess the biomass inputs in terms of carbon content, content of nutrients and of non-useable or pollutants, as this is crucial for the value creation process. Similarly capturing process parameters allow us to improve the value chain.
+
+Ideally, this will also be done via IoT sensors, but there will always be steps within the value chain that have to be checked by certification bodies — the goal here is to automate that as much as possible. The same applies to the overall process, which is documented in the shared audit trail. Because the most important thing is to establish credibility and to regularly check and ensure that it is provided. 
+
+Governing the carbon commons
+The only way this can happed if all this information is shared between participants, all the information is checked for consistency (no double-listing of a carbon-capturing activity on multiple markets), and all this information is stored in a way that limits or eliminates the opportunity for participants to tamper with the data.
+
+The shared information, and its demonstrable accuracy and consistency with other available information, will become the main value driver to avoid “every click a tree” schemes with high engagement scores and low impact.
+
+This could in theory happen centrally — one actor holds the power to monitor everyone else — but the drawbacks of such a solution are obvious. Instead we should follow the decentral (or polycentric) principles based on mutual control established by Nobel Laureate Elinor Ostrom to govern shared beneficial and essential resources, like water. Or carbon.
+
+This is what we consider a shared audit trail.
+
+---
+
+Why carbon, not carbon dioxide?
+If we want to capture carbon, we should replicate its coal production process, not imitate photosynthesis.
+Oliver Beige, Fritz Keller, and About hydrochar
+May 23, 2022
+We have made the point before, but with the Biden administration announcing a note of intent to subsidize Direct Air Capture (DAC) to the tune of 3.5 billion dollars after private investment, we have to make the point more forcefully: Don’t.
+
+There are many promising (and some not so promising) approaches to creating a circular carbon economy and to reduce the global carbon footprint, but DAC has to be at the bottom of that list, so the intense infatuation in certain techie circles (and now by extension, in government circles) continues to befuddle.
+
+It's the kind of technology approach where after ten years everybody will step back, take a second look, and wonder how they got into that mess. In the case of DAC this would mean not only billions of dollars of investment lost, but also ten years of progress.
+
+
+Photo: Chris LeBoutillier
+Why are we so sure about this?
+Direct Air Capture (DAC) is the idea of removing carbon dioxide from the ambient atmosphere and storing it deep underground. Pilot plants exist and have received quite a bit of initial media attention. It certainly appeals on an emotional level since it literally vacuums CO2 out of thin air, nevermind that CO2 is only the fourth most common constituent of dry air at around 420 ppm or 0.04% (and rising) after Nitrogen, Oxygen, and Argon, which makes the chemical process technologically tricky.
+
+We don’t intend to stifle competition among technologies, but large public investments into any one contender should follow sound principles. DAC pretty much violates all of them.
+
+Some very fundamental principles include:
+
+Positive energy balance. DAC is massively energy intensive, which is why its only deployed where energy is ubiquitous, cheap, and fossil-free.
+
+Simple, replicable technology. Both elements of DAC, getting CO2 out of the air and storing it deep underground, are cartoonishly complex, requiring both high up-front investments and high running costs.
+
+Decentralizable technology. The complexity of DAC pretty much kills all chances of it being run is small operations, close to the source. Transportation costs are a major additional factor.
+
+Traceable technology. It’s far from straightforward to document the amount of CO2 captured and sequestered.
+
+The best way to remove carbon dioxide from the air is a billion-year old process known as photosynthesis. It's cheap and has many positive side effects. There is no reason to replicate this natural process using expensive technology.
+
+Store the carbon to ameliorate soil or form massive deposits.
+
+The process to replicate is the way nature creates, stabilizes, and stores carbon for the long haul. Grow plants. Use the edible parts for food and convert the rest into stable carbon. Grow forests, recreate moors. Stabilize carbon via char production and put coal back into the ground.
+
+Do things that make economic and ecological sense. But don't waste energy, money, and public goodwill that can be put to other good uses to mimic photosynthesis.
+
+DAC sounds appealing if you assume that energy is abundant and cheap, so massive electricity bills are not an issue. This severely limits its scope now, and becomes pointless if we ever get such a source of cheap, abundant energy because then we want to be able to reuse carbon in a sustainable manner.
+
+Once you also consider water consumption, land use, or the toxic effects and disposal of the chemical binders used, DAC does not make sense. Moreover, safe and long-term CO2 storage cannot be guaranteed.
+
+When DAC plus CCS is used, the captured CO2 is liquefied by pressure and transported to sites where it can be pumped into geological formations – theoretically for long-term storage. However, this technology is associated with a whole range of risks, a significant danger being, for example, leakage of carbon dioxide out of wells.
+
+And never ever think about sequestering CO2 in the oceans! They already contain too much carbon dioxide and are already turning acidic.
