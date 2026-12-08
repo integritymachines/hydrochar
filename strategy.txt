@@ -1,0 +1,22 @@
+Hydrochar — Strategy
+v0.1 | 2026-12-08 | Claude
+Status: AMBITION A APPROVED. Other sections open.
+
+AMBITION
+Develop and deploy decentralized hydrothermal carbonization of waste biomass into stable carbon. Units are to be economically viable from their products alone, and carbon-negative where a shared audit trail verifies storage. Build the evidence base through scientific collaboration. Finance development with public funding first, then incorporate and raise private capital for deployment.
+
+RATIONALE
+
+SCOPE
+
+APPROACH
+
+ACTORS, ROLES, AUTHORITIES (ARA)
+
+STOCKS, FLOWS, TRANSFORMATIONS (SFT)
+
+PRINCIPLES
+
+CONSTRAINTS
+
+ENDPOINT
